@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-11-28T13:44:13.153Z",
+  "updatedAt": "2026-11-28T21:55:35.821Z",
   "locations": [
     {
       "id": "gtadb-L1047",
@@ -1821,6 +1821,19 @@
       "confidence": "low",
       "tip": "Posible front o compound por el nombre en gtadb. Trata el botín como droga o mercancía. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L472 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L4781",
+      "name": "Ubermacht Dealership",
+      "category": "vehicle",
+      "region": "hamlet",
+      "area": "El Joven Blvd",
+      "wx": -1606,
+      "wy": -1874,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Taller, lavadero o concesionario. El coche se roba aquí o se limpia aquí.",
+      "source": "gtadb L4781 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L48",
