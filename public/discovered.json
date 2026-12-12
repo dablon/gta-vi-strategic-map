@@ -1,7 +1,20 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-11T12:28:03.427Z",
+  "updatedAt": "2026-12-12T07:18:16.662Z",
   "locations": [
+    {
+      "id": "gtadb-L1029",
+      "name": "Lombank",
+      "category": "bank_small",
+      "region": "vice_city",
+      "area": "Downtown",
+      "wx": -603,
+      "wy": -291,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Sucursal detectada en gtadb. Confirma en el juego si es bóveda o banco chico.",
+      "source": "gtadb L1029 (descubierto automáticamente)"
+    },
     {
       "id": "gtadb-L1047",
       "name": "Posible front / almacén (Allied Crystal)",
@@ -991,6 +1004,19 @@
       "source": "gtadb L2265 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L2282",
+      "name": "Fleeca",
+      "category": "bank_small",
+      "region": "vice_city",
+      "area": "Downtown",
+      "wx": -744,
+      "wy": -168,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Sucursal detectada en gtadb. Confirma en el juego si es bóveda o banco chico.",
+      "source": "gtadb L2282 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L2313",
       "name": "City of Vice Fire Rescue Station",
       "category": "police",
@@ -1602,6 +1628,19 @@
       "source": "gtadb L3042 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L3051",
+      "name": "Posible tienda robable (Kelly County)",
+      "category": "stickup",
+      "region": "ambrosia",
+      "area": "Kelly County",
+      "wx": -4092,
+      "wy": 4708,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L3051 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L3064",
       "name": "LTD Gas Station",
       "category": "gas",
@@ -1797,6 +1836,19 @@
       "source": "gtadb L3325 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L3416",
+      "name": "The Atoll Bar & Grill",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 2093,
+      "wy": 1154,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L3416 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L3417",
       "name": "Bull & Buck Steakhouse",
       "category": "stickup",
@@ -1821,6 +1873,19 @@
       "confidence": "low",
       "tip": "Posible front o compound por el nombre en gtadb. Trata el botín como droga o mercancía. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L349 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L3511",
+      "name": "Crastenburg Hotel Poolside Bar",
+      "category": "stickup",
+      "region": "leonida_keys",
+      "area": "Sunbelt Hwy",
+      "wx": -2741,
+      "wy": -6413,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L3511 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L353",
@@ -2031,6 +2096,19 @@
       "source": "gtadb L401 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L4031",
+      "name": "Tequesta East Bar",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Tequesta",
+      "wx": -828,
+      "wy": -1429,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L4031 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L422",
       "name": "Rivo Bridge",
       "category": "transit",
@@ -2055,6 +2133,19 @@
       "confidence": "low",
       "tip": "Estación nueva en gtadb. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L423 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L4234",
+      "name": "Marbles",
+      "category": "stickup",
+      "region": "ambrosia",
+      "area": "Pine St",
+      "wx": -3085,
+      "wy": 4304,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L4234 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L4236",
@@ -2133,6 +2224,19 @@
       "confidence": "low",
       "tip": "Estación nueva en gtadb. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L439 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L4396",
+      "name": "Tiki Touchdown",
+      "category": "stickup",
+      "region": "leonida_keys",
+      "area": "Key Lento",
+      "wx": -2477,
+      "wy": -5653,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L4396 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L44",
@@ -2291,6 +2395,32 @@
       "source": "gtadb L4835 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L4841",
+      "name": "Janus Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 1930,
+      "wy": -270,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L4841 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L4861",
+      "name": "Zaffre Poolside Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Washington Beach",
+      "wx": 1839,
+      "wy": 2095,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L4861 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L4871",
       "name": "Food Mart",
       "category": "stickup",
@@ -2317,6 +2447,19 @@
       "source": "gtadb L4878 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L489",
+      "name": "Lombank",
+      "category": "bank_small",
+      "region": "vice_city",
+      "area": "Crosstown",
+      "wx": -351,
+      "wy": 1610,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Sucursal detectada en gtadb. Confirma en el juego si es bóveda o banco chico. gtadb lo marca como no confirmado.",
+      "source": "gtadb L489 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L4893",
       "name": "Beach Please",
       "category": "stickup",
@@ -2341,6 +2484,19 @@
       "confidence": "medium",
       "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
       "source": "gtadb L4896 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L4904",
+      "name": "Barra Rosa Pool Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 2062,
+      "wy": -279,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L4904 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L4906",
@@ -2681,6 +2837,19 @@
       "source": "gtadb L602 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L606",
+      "name": "La Medusa",
+      "category": "stickup",
+      "region": "leonida_keys",
+      "area": "Key Lento",
+      "wx": -3314,
+      "wy": -6587,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L606 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L6068",
       "name": "Gator Shack",
       "category": "stickup",
@@ -2770,6 +2939,344 @@
       "confidence": "medium",
       "tip": "Taller, lavadero o concesionario. El coche se roba aquí o se limpia aquí.",
       "source": "gtadb L6210 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6260",
+      "name": "Posible tienda robable (Sixth & Harper)",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Sixth & Harper",
+      "wx": 1595,
+      "wy": 291,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6260 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6265",
+      "name": "Lombank",
+      "category": "bank_small",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 1411,
+      "wy": 353,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Sucursal detectada en gtadb. Confirma en el juego si es bóveda o banco chico.",
+      "source": "gtadb L6265 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6266",
+      "name": "Posible tienda robable (Portside Ln)",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Portside Ln",
+      "wx": 1263,
+      "wy": 592,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6266 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6268",
+      "name": "Posible tienda robable (Ocean Beach)",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 1927,
+      "wy": -177,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6268 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6269",
+      "name": "The Sumerian Poolside Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 2016,
+      "wy": 26,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6269 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6270",
+      "name": "Básica Living Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 1822,
+      "wy": 61,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6270 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6271",
+      "name": "Ocean Bay Apartments Rooftop Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 2073,
+      "wy": 958,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6271 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6274",
+      "name": "Crystal Beach Club Outdoor Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 2084,
+      "wy": 1370,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6274 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6276",
+      "name": "Y Hotel Outdoor Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Shorebeach Rd",
+      "wx": 2062,
+      "wy": 1606,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6276 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6277",
+      "name": "Albany Hotel Poolside Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Shorebeach Rd",
+      "wx": 2004,
+      "wy": 1784,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6277 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6278",
+      "name": "High Tide Hotel Rooftop Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Shorebeach Rd",
+      "wx": 1963,
+      "wy": 1871,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6278 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6279",
+      "name": "La Vilette Rooftop Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 1895,
+      "wy": 1908,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6279 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6280",
+      "name": "La Vilette Poolside Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Washington Beach",
+      "wx": 1950,
+      "wy": 2025,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6280 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6281",
+      "name": "Brandy Carmine Hotel Bar",
+      "category": "stickup",
+      "region": "vice_beach",
+      "area": "Northside Ave",
+      "wx": 1577,
+      "wy": 2595,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6281 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6294",
+      "name": "Paradise RV Park Bar",
+      "category": "stickup",
+      "region": "grassrivers",
+      "area": "Mariana County",
+      "wx": -4091,
+      "wy": -3089,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6294 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6295",
+      "name": "Nate's Bar",
+      "category": "stickup",
+      "region": "grassrivers",
+      "area": "Watson Bay",
+      "wx": -4989,
+      "wy": -3596,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6295 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6296",
+      "name": "Manatee's Rest",
+      "category": "stickup",
+      "region": "leonida_keys",
+      "area": "Dolphin Dr",
+      "wx": -1901,
+      "wy": -5502,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6296 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6297",
+      "name": "The Cheeky Mutineer",
+      "category": "stickup",
+      "region": "leonida_keys",
+      "area": "Key Lento",
+      "wx": -2531,
+      "wy": -5716,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6297 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6300",
+      "name": "Bonds Bistro",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Bounty Plaza Mall",
+      "wx": -1280,
+      "wy": -1632,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6300 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6305",
+      "name": "Vice Seven Condominiums Bar",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Tequesta",
+      "wx": -1034,
+      "wy": -1008,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6305 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6306",
+      "name": "Vesper Rooftop Bar",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Tequesta",
+      "wx": -758,
+      "wy": -1069,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6306 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6309",
+      "name": "Monezza Heights Deck Bar",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Harbor View Ct",
+      "wx": -183,
+      "wy": -1220,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6309 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6310",
+      "name": "Tides Bar",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Tequesta",
+      "wx": -507,
+      "wy": -813,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6310 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6311",
+      "name": "Posible tienda robable (zona)",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Posible tienda robable (zona)",
+      "wx": -426,
+      "wy": -839,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6311 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6312",
+      "name": "Fleeca",
+      "category": "bank_small",
+      "region": "vice_city",
+      "area": "Bounty Plaza Mall",
+      "wx": -1274,
+      "wy": -1695,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Sucursal detectada en gtadb. Confirma en el juego si es bóveda o banco chico.",
+      "source": "gtadb L6312 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6313",
+      "name": "ShoreFront",
+      "category": "bank_small",
+      "region": "vice_city",
+      "area": "Downtown",
+      "wx": -767,
+      "wy": -238,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Sucursal detectada en gtadb. Confirma en el juego si es bóveda o banco chico.",
+      "source": "gtadb L6313 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L633",
@@ -5034,19 +5541,6 @@
       "source": "ign 1089595 (Gym)"
     },
     {
-      "id": "ign-1089596",
-      "name": "Vice Seven Condominiums Gym",
-      "category": "gym",
-      "region": "vice_city",
-      "area": "Tequesta",
-      "wx": -1024,
-      "wy": -996,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Gimnasio marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089596 (Gym)"
-    },
-    {
       "id": "ign-1089597",
       "name": "Grand Majestic Gym",
       "category": "gym",
@@ -5760,19 +6254,6 @@
       "confidence": "medium",
       "tip": "Actividad marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1089666 (Arcade)"
-    },
-    {
-      "id": "ign-1089667",
-      "name": "Arcade — Street Trash 3: Dezombifier — Ocean Beach 1",
-      "category": "activity",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 1582,
-      "wy": 302,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Actividad marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089667 (Arcade)"
     },
     {
       "id": "ign-1089668",
@@ -7556,17 +8037,17 @@
       "source": "ign 1089817 (ATM)"
     },
     {
-      "id": "ign-1089820",
-      "name": "ATM — Downtown 3",
+      "id": "ign-1089818",
+      "name": "ATM — Downtown 12",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
-      "wx": -592,
-      "wy": -298,
+      "wx": -602,
+      "wy": -312,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089820 (ATM)"
+      "source": "ign 1089818 (ATM)"
     },
     {
       "id": "ign-1089822",
@@ -7645,19 +8126,6 @@
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1089831 (ATM)"
-    },
-    {
-      "id": "ign-1089832",
-      "name": "ATM — Downtown 14",
-      "category": "atm",
-      "region": "vice_city",
-      "area": "Downtown",
-      "wx": -771,
-      "wy": -235,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089832 (ATM)"
     },
     {
       "id": "ign-1089834",
@@ -8009,6 +8477,19 @@
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1089884 (ATM)"
+    },
+    {
+      "id": "ign-1089886",
+      "name": "ATM — Ocean Beach 19",
+      "category": "atm",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 1787,
+      "wy": 41,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089886 (ATM)"
     },
     {
       "id": "ign-1089888",
@@ -9311,19 +9792,6 @@
       "source": "ign 1090065 (ATM (Towable))"
     },
     {
-      "id": "ign-1090067",
-      "name": "ATM (Towable) — Ocean Beach 5",
-      "category": "atm",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 1401,
-      "wy": 360,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090067 (ATM (Towable))"
-    },
-    {
       "id": "ign-1090068",
       "name": "ATM (Towable) — Ocean Beach 10",
       "category": "atm",
@@ -9517,19 +9985,6 @@
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090086 (ATM (Towable))"
-    },
-    {
-      "id": "ign-1090087",
-      "name": "ATM (Towable) — Stockyard 1",
-      "category": "atm",
-      "region": "vice_city",
-      "area": "Stockyard",
-      "wx": -357,
-      "wy": 1611,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090087 (ATM (Towable))"
     },
     {
       "id": "ign-1090091",
@@ -9818,19 +10273,6 @@
       "source": "ign 1090122 (ATM (Towable))"
     },
     {
-      "id": "ign-1090133",
-      "name": "Downtown Fleeca Big Bank",
-      "category": "bank_vault",
-      "region": "vice_city",
-      "area": "Downtown",
-      "wx": -732,
-      "wy": -174,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Banco grande marcado en IGN. Las bóvedas abren tarde y dan 4 estrellas. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090133 (Big Bank)"
-    },
-    {
       "id": "ign-1090150",
       "name": "All That Glitters",
       "category": "jewelry",
@@ -9987,19 +10429,6 @@
       "source": "ign 1090223 (Convenience Store)"
     },
     {
-      "id": "ign-1090246",
-      "name": "¡Superprecios! Market",
-      "category": "stickup",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 1783,
-      "wy": 44,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090246 (Convenience Store)"
-    },
-    {
       "id": "ign-1090251",
       "name": "Taco Bomb - West Kalaga",
       "category": "stickup",
@@ -10011,19 +10440,6 @@
       "confidence": "medium",
       "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090251 (Fast Food)"
-    },
-    {
-      "id": "ign-1090252",
-      "name": "Marbles - Ambrosia",
-      "category": "stickup",
-      "region": "ambrosia",
-      "area": "Ambrosia",
-      "wx": -3090,
-      "wy": 4317,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090252 (Fast Food)"
     },
     {
       "id": "ign-1090253",
@@ -11090,19 +11506,6 @@
       "confidence": "medium",
       "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090373 (Knife Flight)"
-    },
-    {
-      "id": "ign-1090374",
-      "name": "Tequesta Tides Hotel & Spa South Knife Flight",
-      "category": "stunt",
-      "region": "vice_city",
-      "area": "Tequesta",
-      "wx": -504,
-      "wy": -826,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090374 (Knife Flight)"
     },
     {
       "id": "ign-1090375",
@@ -15161,6 +15564,19 @@
       "source": "ign 1090847 (Bus Stop)"
     },
     {
+      "id": "ign-1090849",
+      "name": "Bus Stop — SW 7th St",
+      "category": "transit",
+      "region": "vice_city",
+      "area": "Peacock Bay",
+      "wx": -1193,
+      "wy": -1649,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090849 (Bus Stop)"
+    },
+    {
       "id": "ign-1090851",
       "name": "Bus Stop — South Vice Ave - B",
       "category": "transit",
@@ -15172,19 +15588,6 @@
       "confidence": "medium",
       "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090851 (Bus Stop)"
-    },
-    {
-      "id": "ign-1090852",
-      "name": "Bus Stop — SW 5th Ave - C",
-      "category": "transit",
-      "region": "vice_city",
-      "area": "Peacock Bay",
-      "wx": -1225,
-      "wy": -1638,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090852 (Bus Stop)"
     },
     {
       "id": "ign-1090853",
@@ -16110,19 +16513,6 @@
       "source": "ign 1091042 (Bus Stop)"
     },
     {
-      "id": "ign-1091045",
-      "name": "Bus Stop — Shorebeach Rd - C",
-      "category": "transit",
-      "region": "vice_beach",
-      "area": "Washington Beach",
-      "wx": 1874,
-      "wy": 1894,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091045 (Bus Stop)"
-    },
-    {
       "id": "ign-1091047",
       "name": "Bus Stop — Atlantic Ave - Q",
       "category": "transit",
@@ -16667,19 +17057,6 @@
       "confidence": "medium",
       "tip": "Vehículo raro o encargo marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091187 (Moses Vehicle)"
-    },
-    {
-      "id": "ign-1091212",
-      "name": "Casual & Street — Slinger - Downtown",
-      "category": "clothing",
-      "region": "vice_city",
-      "area": "Downtown",
-      "wx": -773,
-      "wy": -281,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda de ropa o estilo marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091212 (Casual & Street)"
     },
     {
       "id": "ign-1091222",
@@ -17553,19 +17930,6 @@
       "source": "ign 1091408 (Cafes & Takeout)"
     },
     {
-      "id": "ign-1091409",
-      "name": "Cafes & Takeout — Milk King - Ocean Beach — Ocean Beach 2",
-      "category": "food",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 1914,
-      "wy": -171,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091409 (Cafes & Takeout)"
-    },
-    {
       "id": "ign-1091410",
       "name": "Cafes & Takeout — Mariana's Caféteria",
       "category": "food",
@@ -17722,19 +18086,6 @@
       "source": "ign 1091432 (Bar)"
     },
     {
-      "id": "ign-1091434",
-      "name": "Brandy Carmine Hotel Bar",
-      "category": "bar",
-      "region": "vice_beach",
-      "area": "Washington Beach",
-      "wx": 1561,
-      "wy": 2591,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091434 (Bar)"
-    },
-    {
       "id": "ign-1091439",
       "name": "Riverbank Waterside Bar",
       "category": "bar",
@@ -17787,19 +18138,6 @@
       "source": "ign 1091447 (Bar)"
     },
     {
-      "id": "ign-1091450",
-      "name": "La Villette Poolside Bar",
-      "category": "bar",
-      "region": "vice_beach",
-      "area": "Washington Beach",
-      "wx": 1935,
-      "wy": 2021,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091450 (Bar)"
-    },
-    {
       "id": "ign-1091452",
       "name": "The Savannah Restaurant & Bar",
       "category": "bar",
@@ -17824,32 +18162,6 @@
       "confidence": "medium",
       "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091453 (Bar)"
-    },
-    {
-      "id": "ign-1091454",
-      "name": "High Tide Hotel Rooftop Bar",
-      "category": "bar",
-      "region": "vice_beach",
-      "area": "Washington Beach",
-      "wx": 1948,
-      "wy": 1876,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091454 (Bar)"
-    },
-    {
-      "id": "ign-1091459",
-      "name": "Albany Hotel Outdoor Bar",
-      "category": "bar",
-      "region": "vice_beach",
-      "area": "Washington Beach",
-      "wx": 2003,
-      "wy": 1784,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091459 (Bar)"
     },
     {
       "id": "ign-1091460",
@@ -17891,32 +18203,6 @@
       "source": "ign 1091462 (Bar)"
     },
     {
-      "id": "ign-1091467",
-      "name": "Y Hotel Outdoor Bar",
-      "category": "bar",
-      "region": "vice_beach",
-      "area": "Washington Beach",
-      "wx": 2043,
-      "wy": 1607,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091467 (Bar)"
-    },
-    {
-      "id": "ign-1091472",
-      "name": "Crystal Beach Club Outdoor Bar",
-      "category": "bar",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 2066,
-      "wy": 1374,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091472 (Bar)"
-    },
-    {
       "id": "ign-1091473",
       "name": "Eden Grove",
       "category": "bar",
@@ -17928,32 +18214,6 @@
       "confidence": "medium",
       "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091473 (Bar)"
-    },
-    {
-      "id": "ign-1091475",
-      "name": "Vesper Rooftop Bar",
-      "category": "bar",
-      "region": "vice_city",
-      "area": "Tequesta",
-      "wx": -766,
-      "wy": -1064,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091475 (Bar)"
-    },
-    {
-      "id": "ign-1091476",
-      "name": "The Atoll",
-      "category": "bar",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 2078,
-      "wy": 1151,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091476 (Bar)"
     },
     {
       "id": "ign-1091477",
@@ -18008,19 +18268,6 @@
       "source": "ign 1091486 (Bar)"
     },
     {
-      "id": "ign-1091491",
-      "name": "Tequesta East Bar",
-      "category": "bar",
-      "region": "vice_city",
-      "area": "Tequesta",
-      "wx": -840,
-      "wy": -1428,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091491 (Bar)"
-    },
-    {
       "id": "ign-1091492",
       "name": "Akio Hotel Poolside Bar",
       "category": "bar",
@@ -18032,19 +18279,6 @@
       "confidence": "medium",
       "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091492 (Bar)"
-    },
-    {
-      "id": "ign-1091493",
-      "name": "Monezza Heights Deck Bar",
-      "category": "bar",
-      "region": "vice_city",
-      "area": "Tequesta",
-      "wx": -193,
-      "wy": -1216,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091493 (Bar)"
     },
     {
       "id": "ign-1091496",
@@ -18099,19 +18333,6 @@
       "source": "ign 1091512 (Bar)"
     },
     {
-      "id": "ign-1091513",
-      "name": "Barra Rosa Drinks Stand",
-      "category": "bar",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 2039,
-      "wy": -262,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091513 (Bar)"
-    },
-    {
       "id": "ign-1091519",
       "name": "Beach Club Cafe",
       "category": "bar",
@@ -18123,71 +18344,6 @@
       "confidence": "medium",
       "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091519 (Bar)"
-    },
-    {
-      "id": "ign-1091520",
-      "name": "Paradise RV Park Bar",
-      "category": "bar",
-      "region": "grassrivers",
-      "area": "Watson Bay",
-      "wx": -4095,
-      "wy": -3090,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091520 (Bar)"
-    },
-    {
-      "id": "ign-1091522",
-      "name": "Nate's Bar",
-      "category": "bar",
-      "region": "grassrivers",
-      "area": "Watson Bay",
-      "wx": -4992,
-      "wy": -3597,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091522 (Bar)"
-    },
-    {
-      "id": "ign-1091526",
-      "name": "Manatee's Rest",
-      "category": "bar",
-      "region": "leonida_keys",
-      "area": "Key Lento",
-      "wx": -1906,
-      "wy": -5503,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091526 (Bar)"
-    },
-    {
-      "id": "ign-1091527",
-      "name": "Tiki Touchdown",
-      "category": "bar",
-      "region": "leonida_keys",
-      "area": "Key Lento",
-      "wx": -2483,
-      "wy": -5655,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091527 (Bar)"
-    },
-    {
-      "id": "ign-1091528",
-      "name": "The Cheeky Mutineer",
-      "category": "bar",
-      "region": "leonida_keys",
-      "area": "Key Lento",
-      "wx": -2535,
-      "wy": -5719,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091528 (Bar)"
     },
     {
       "id": "ign-1091532",
@@ -18747,19 +18903,6 @@
       "confidence": "medium",
       "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091590 (Street Food)"
-    },
-    {
-      "id": "ign-1091591",
-      "name": "Street Food — Thrillbilly Mud Club BBQ Tent",
-      "category": "food",
-      "region": "ambrosia",
-      "area": "Ambrosia",
-      "wx": -4095,
-      "wy": 4711,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091591 (Street Food)"
     },
     {
       "id": "ign-1091592",
@@ -22075,19 +22218,6 @@
       "confidence": "medium",
       "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091935 (Nine1Nine)"
-    },
-    {
-      "id": "ign-1091936",
-      "name": "Nine1Nine — Julia - Silver",
-      "category": "collectible",
-      "region": "vice_city",
-      "area": "Peacock Bay",
-      "wx": -1272,
-      "wy": -1686,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091936 (Nine1Nine)"
     },
     {
       "id": "ign-1091937",
