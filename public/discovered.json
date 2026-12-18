@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-18T19:20:53.361Z",
+  "updatedAt": "2026-12-18T23:12:50.874Z",
   "locations": [
     {
       "id": "gtadb-L1029",
@@ -5424,6 +5424,19 @@
       "source": "ign 1089523 (Basketball Hoop)"
     },
     {
+      "id": "ign-1089525",
+      "name": "Basketball Hoop — Hoop 69 – Vice-Dale County",
+      "category": "sport",
+      "region": "vice_city",
+      "area": "Balsero",
+      "wx": -2009,
+      "wy": 802,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Deporte marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089525 (Basketball Hoop)"
+    },
+    {
       "id": "ign-1089527",
       "name": "Basketball Hoop — Hoop 71 – Vice-Dale County",
       "category": "sport",
@@ -5567,17 +5580,17 @@
       "source": "ign 1089537 (Basketball Hoop)"
     },
     {
-      "id": "ign-1089538",
-      "name": "Basketball Hoop — Hoop 82 – Vice-Dale County",
+      "id": "ign-1089539",
+      "name": "Basketball Hoop — Hoop 83 – Vice-Dale County",
       "category": "sport",
       "region": "vice_beach",
       "area": "Washington Beach",
-      "wx": 858,
-      "wy": 2394,
+      "wx": 845,
+      "wy": 2401,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Deporte marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089538 (Basketball Hoop)"
+      "source": "ign 1089539 (Basketball Hoop)"
     },
     {
       "id": "ign-1089540",
@@ -5799,6 +5812,19 @@
       "confidence": "medium",
       "tip": "Deporte marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1089562 (Golf Course)"
+    },
+    {
+      "id": "ign-1089564",
+      "name": "Pool Table — Opponent Pool - Jacob's Tavern",
+      "category": "sport",
+      "region": "mount_kalaga",
+      "area": "Millport",
+      "wx": -1113,
+      "wy": 6495,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Deporte marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089564 (Pool Table)"
     },
     {
       "id": "ign-1089569",
@@ -6826,6 +6852,19 @@
       "confidence": "medium",
       "tip": "Actividad marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1089671 (Arcade)"
+    },
+    {
+      "id": "ign-1089672",
+      "name": "Arcade — Street Trash 3: Dezombifier — Rockridge 1",
+      "category": "activity",
+      "region": "vice_city",
+      "area": "Rockridge",
+      "wx": -1109,
+      "wy": 734,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Actividad marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089672 (Arcade)"
     },
     {
       "id": "ign-1089673",
@@ -8545,7 +8584,7 @@
     },
     {
       "id": "ign-1089816",
-      "name": "ATM — Tequesta 4",
+      "name": "ATM — Tequesta 9",
       "category": "atm",
       "region": "vice_city",
       "area": "Tequesta",
@@ -8584,7 +8623,7 @@
     },
     {
       "id": "ign-1089823",
-      "name": "ATM — Tequesta 6",
+      "name": "ATM — Tequesta 4",
       "category": "atm",
       "region": "vice_city",
       "area": "Tequesta",
@@ -8620,6 +8659,19 @@
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1089826 (ATM)"
+    },
+    {
+      "id": "ign-1089828",
+      "name": "ATM — Tequesta 6",
+      "category": "atm",
+      "region": "vice_city",
+      "area": "Tequesta",
+      "wx": -946,
+      "wy": -1103,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089828 (ATM)"
     },
     {
       "id": "ign-1089829",
@@ -8662,7 +8714,7 @@
     },
     {
       "id": "ign-1089835",
-      "name": "ATM — Tequesta 9",
+      "name": "ATM — Tequesta 8",
       "category": "atm",
       "region": "vice_city",
       "area": "Tequesta",
@@ -8701,7 +8753,7 @@
     },
     {
       "id": "ign-1089838",
-      "name": "ATM — Downtown 8",
+      "name": "ATM — Downtown 7",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -8740,7 +8792,7 @@
     },
     {
       "id": "ign-1089841",
-      "name": "ATM — Downtown 9",
+      "name": "ATM — Downtown 5",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -8753,7 +8805,7 @@
     },
     {
       "id": "ign-1089842",
-      "name": "ATM — Vice City 7",
+      "name": "ATM — Vice City 9",
       "category": "atm",
       "region": "vice_city",
       "area": "Vice City",
@@ -8766,7 +8818,7 @@
     },
     {
       "id": "ign-1089843",
-      "name": "ATM — Bayside 3",
+      "name": "ATM — Bayside 1",
       "category": "atm",
       "region": "vice_city",
       "area": "Bayside",
@@ -8792,7 +8844,7 @@
     },
     {
       "id": "ign-1089846",
-      "name": "ATM — Vice City 6",
+      "name": "ATM — Vice City 8",
       "category": "atm",
       "region": "vice_city",
       "area": "Vice City",
@@ -8805,7 +8857,7 @@
     },
     {
       "id": "ign-1089849",
-      "name": "ATM — Bayside 1",
+      "name": "ATM — Bayside 5",
       "category": "atm",
       "region": "vice_city",
       "area": "Bayside",
@@ -8844,7 +8896,7 @@
     },
     {
       "id": "ign-1089860",
-      "name": "ATM — Vice City 9",
+      "name": "ATM — Vice City 5",
       "category": "atm",
       "region": "vice_city",
       "area": "Vice City",
@@ -8896,7 +8948,7 @@
     },
     {
       "id": "ign-1089866",
-      "name": "ATM — Peacock Bay 4",
+      "name": "ATM — Peacock Bay 3",
       "category": "atm",
       "region": "hamlet",
       "area": "Peacock Bay",
@@ -8948,7 +9000,7 @@
     },
     {
       "id": "ign-1089871",
-      "name": "ATM — Ocean Beach 4",
+      "name": "ATM — Ocean Beach 1",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -8961,7 +9013,7 @@
     },
     {
       "id": "ign-1089872",
-      "name": "ATM — Ocean Beach 10",
+      "name": "ATM — Ocean Beach 20",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -8974,7 +9026,7 @@
     },
     {
       "id": "ign-1089873",
-      "name": "ATM — Little Cuba 1",
+      "name": "ATM — Little Cuba 2",
       "category": "atm",
       "region": "vice_city",
       "area": "Little Cuba",
@@ -8987,7 +9039,7 @@
     },
     {
       "id": "ign-1089874",
-      "name": "ATM — Little Cuba 2",
+      "name": "ATM — Little Cuba 1",
       "category": "atm",
       "region": "vice_city",
       "area": "Little Cuba",
@@ -9000,7 +9052,7 @@
     },
     {
       "id": "ign-1089875",
-      "name": "ATM — VCIA 4",
+      "name": "ATM — VCIA 2",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
@@ -9039,7 +9091,7 @@
     },
     {
       "id": "ign-1089878",
-      "name": "ATM — Ocean Beach 6",
+      "name": "ATM — Ocean Beach 7",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9052,7 +9104,7 @@
     },
     {
       "id": "ign-1089879",
-      "name": "ATM — Ocean Beach 22",
+      "name": "ATM — Ocean Beach 6",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9091,7 +9143,7 @@
     },
     {
       "id": "ign-1089884",
-      "name": "ATM — Ocean Beach 5",
+      "name": "ATM — Ocean Beach 2",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9104,7 +9156,7 @@
     },
     {
       "id": "ign-1089886",
-      "name": "ATM — Ocean Beach 21",
+      "name": "ATM — Ocean Beach 5",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9130,7 +9182,7 @@
     },
     {
       "id": "ign-1089888",
-      "name": "ATM — Ocean Beach 18",
+      "name": "ATM — Ocean Beach 3",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9143,7 +9195,7 @@
     },
     {
       "id": "ign-1089889",
-      "name": "ATM — Ocean Beach 19",
+      "name": "ATM — Ocean Beach 4",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9169,7 +9221,7 @@
     },
     {
       "id": "ign-1089892",
-      "name": "ATM — Bayside 2",
+      "name": "ATM — Bayside 4",
       "category": "atm",
       "region": "vice_city",
       "area": "Bayside",
@@ -9182,7 +9234,7 @@
     },
     {
       "id": "ign-1089894",
-      "name": "ATM — Ocean Beach 14",
+      "name": "ATM — Ocean Beach 12",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9192,6 +9244,19 @@
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1089894 (ATM)"
+    },
+    {
+      "id": "ign-1089896",
+      "name": "ATM — Ocean Beach 16",
+      "category": "atm",
+      "region": "vice_beach",
+      "area": "Ocean Beach",
+      "wx": 1814,
+      "wy": 232,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089896 (ATM)"
     },
     {
       "id": "ign-1089899",
@@ -9208,7 +9273,7 @@
     },
     {
       "id": "ign-1089900",
-      "name": "ATM — VCIA 13",
+      "name": "ATM — VCIA 12",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
@@ -9221,7 +9286,7 @@
     },
     {
       "id": "ign-1089901",
-      "name": "ATM — Crosstown 5",
+      "name": "ATM — Crosstown 4",
       "category": "atm",
       "region": "vice_city",
       "area": "Crosstown",
@@ -9234,7 +9299,7 @@
     },
     {
       "id": "ign-1089903",
-      "name": "ATM — Bayside 4",
+      "name": "ATM — Bayside 3",
       "category": "atm",
       "region": "vice_city",
       "area": "Bayside",
@@ -9260,7 +9325,7 @@
     },
     {
       "id": "ign-1089905",
-      "name": "ATM — Crosstown 6",
+      "name": "ATM — Crosstown 3",
       "category": "atm",
       "region": "vice_city",
       "area": "Crosstown",
@@ -9272,21 +9337,8 @@
       "source": "ign 1089905 (ATM)"
     },
     {
-      "id": "ign-1089906",
-      "name": "ATM — Balsero 6",
-      "category": "atm",
-      "region": "vice_city",
-      "area": "Balsero",
-      "wx": -1837,
-      "wy": 369,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089906 (ATM)"
-    },
-    {
       "id": "ign-1089909",
-      "name": "ATM — Balsero 4",
+      "name": "ATM — Balsero 5",
       "category": "atm",
       "region": "vice_city",
       "area": "Balsero",
@@ -9299,7 +9351,7 @@
     },
     {
       "id": "ign-1089910",
-      "name": "ATM — Crosstown 3",
+      "name": "ATM — Crosstown 5",
       "category": "atm",
       "region": "vice_city",
       "area": "Crosstown",
@@ -9312,7 +9364,7 @@
     },
     {
       "id": "ign-1089911",
-      "name": "ATM — VCIA 9",
+      "name": "ATM — VCIA 7",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
@@ -9325,7 +9377,7 @@
     },
     {
       "id": "ign-1089912",
-      "name": "ATM — Ocean Beach 8",
+      "name": "ATM — Ocean Beach 10",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9338,7 +9390,7 @@
     },
     {
       "id": "ign-1089913",
-      "name": "ATM — VCIA 14",
+      "name": "ATM — VCIA 10",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
@@ -9351,7 +9403,7 @@
     },
     {
       "id": "ign-1089914",
-      "name": "ATM — Ocean Beach 12",
+      "name": "ATM — Ocean Beach 8",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9363,21 +9415,8 @@
       "source": "ign 1089914 (ATM)"
     },
     {
-      "id": "ign-1089917",
-      "name": "ATM — VCIA 12",
-      "category": "atm",
-      "region": "vice_city",
-      "area": "VCIA",
-      "wx": -2325,
-      "wy": -827,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089917 (ATM)"
-    },
-    {
       "id": "ign-1089918",
-      "name": "ATM — VCIA 7",
+      "name": "ATM — VCIA 3",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
@@ -9389,21 +9428,21 @@
       "source": "ign 1089918 (ATM)"
     },
     {
-      "id": "ign-1089920",
-      "name": "ATM — VCIA 5",
+      "id": "ign-1089921",
+      "name": "ATM — VCIA 4",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
-      "wx": -2322,
-      "wy": -757,
+      "wx": -2323,
+      "wy": -751,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089920 (ATM)"
+      "source": "ign 1089921 (ATM)"
     },
     {
       "id": "ign-1089922",
-      "name": "ATM — VCIA 2",
+      "name": "ATM — VCIA 11",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
@@ -9415,8 +9454,21 @@
       "source": "ign 1089922 (ATM)"
     },
     {
+      "id": "ign-1089923",
+      "name": "ATM — VCIA 8",
+      "category": "atm",
+      "region": "vice_city",
+      "area": "VCIA",
+      "wx": -2335,
+      "wy": -829,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089923 (ATM)"
+    },
+    {
       "id": "ign-1089925",
-      "name": "ATM — VCIA 6",
+      "name": "ATM — VCIA 16",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
@@ -9442,7 +9494,7 @@
     },
     {
       "id": "ign-1089928",
-      "name": "ATM — La Perle 3",
+      "name": "ATM — La Perle 2",
       "category": "atm",
       "region": "vice_city",
       "area": "La Perle",
@@ -9455,7 +9507,7 @@
     },
     {
       "id": "ign-1089932",
-      "name": "ATM — VCIA 3",
+      "name": "ATM — VCIA 6",
       "category": "atm",
       "region": "vice_city",
       "area": "VCIA",
@@ -9481,7 +9533,7 @@
     },
     {
       "id": "ign-1089936",
-      "name": "ATM — Ocean Beach 23",
+      "name": "ATM — Ocean Beach 14",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9494,7 +9546,7 @@
     },
     {
       "id": "ign-1089937",
-      "name": "ATM — Stockyard 5",
+      "name": "ATM — Stockyard 2",
       "category": "atm",
       "region": "vice_city",
       "area": "Stockyard",
@@ -9507,7 +9559,7 @@
     },
     {
       "id": "ign-1089938",
-      "name": "ATM — La Perle 2",
+      "name": "ATM — La Perle 3",
       "category": "atm",
       "region": "vice_city",
       "area": "La Perle",
@@ -9520,7 +9572,7 @@
     },
     {
       "id": "ign-1089940",
-      "name": "ATM — Ocean Beach 20",
+      "name": "ATM — Ocean Beach 9",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9533,7 +9585,7 @@
     },
     {
       "id": "ign-1089941",
-      "name": "ATM — Ocean Beach 11",
+      "name": "ATM — Ocean Beach 13",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9546,7 +9598,7 @@
     },
     {
       "id": "ign-1089942",
-      "name": "ATM — Ocean Beach 2",
+      "name": "ATM — Ocean Beach 11",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9559,7 +9611,7 @@
     },
     {
       "id": "ign-1089945",
-      "name": "ATM — Stockyard 1",
+      "name": "ATM — Stockyard 5",
       "category": "atm",
       "region": "leonard",
       "area": "Stockyard",
@@ -9572,7 +9624,7 @@
     },
     {
       "id": "ign-1089946",
-      "name": "ATM — Balsero 2",
+      "name": "ATM — Balsero 3",
       "category": "atm",
       "region": "vice_city",
       "area": "Balsero",
@@ -9585,7 +9637,7 @@
     },
     {
       "id": "ign-1089947",
-      "name": "ATM — Ocean Beach 9",
+      "name": "ATM — Ocean Beach 21",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -9611,7 +9663,7 @@
     },
     {
       "id": "ign-1089949",
-      "name": "ATM — Stockyard 2",
+      "name": "ATM — Stockyard 3",
       "category": "atm",
       "region": "leonard",
       "area": "Stockyard",
@@ -9624,7 +9676,7 @@
     },
     {
       "id": "ign-1089950",
-      "name": "ATM — Washington Beach 1",
+      "name": "ATM — Washington Beach 4",
       "category": "atm",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -9637,7 +9689,7 @@
     },
     {
       "id": "ign-1089951",
-      "name": "ATM — Washington Beach 4",
+      "name": "ATM — Washington Beach 1",
       "category": "atm",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -9650,7 +9702,7 @@
     },
     {
       "id": "ign-1089956",
-      "name": "ATM — Balsero 1",
+      "name": "ATM — Balsero 2",
       "category": "atm",
       "region": "vice_city",
       "area": "Balsero",
@@ -9702,7 +9754,7 @@
     },
     {
       "id": "ign-1089964",
-      "name": "ATM — Washington Beach 3",
+      "name": "ATM — Washington Beach 2",
       "category": "atm",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -9715,7 +9767,7 @@
     },
     {
       "id": "ign-1089965",
-      "name": "ATM — Belville 2",
+      "name": "ATM — Belville 1",
       "category": "atm",
       "region": "leonard",
       "area": "Belville",
@@ -9728,7 +9780,7 @@
     },
     {
       "id": "ign-1089967",
-      "name": "ATM — Waning Sands 2",
+      "name": "ATM — Waning Sands 4",
       "category": "atm",
       "region": "leonard",
       "area": "Waning Sands",
@@ -9767,7 +9819,7 @@
     },
     {
       "id": "ign-1089970",
-      "name": "ATM — Balsero 3",
+      "name": "ATM — Balsero 6",
       "category": "atm",
       "region": "vice_city",
       "area": "Balsero",
@@ -9780,7 +9832,7 @@
     },
     {
       "id": "ign-1089971",
-      "name": "ATM — Leonard County 2",
+      "name": "ATM — Leonard County 3",
       "category": "atm",
       "region": "leonard",
       "area": "Leonard County",
@@ -9792,8 +9844,21 @@
       "source": "ign 1089971 (ATM)"
     },
     {
+      "id": "ign-1089972",
+      "name": "ATM — Leonard County 1",
+      "category": "atm",
+      "region": "leonard",
+      "area": "Leonard County",
+      "wx": -197,
+      "wy": 3068,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089972 (ATM)"
+    },
+    {
       "id": "ign-1089973",
-      "name": "ATM — Waning Sands 1",
+      "name": "ATM — Waning Sands 2",
       "category": "atm",
       "region": "leonard",
       "area": "Waning Sands",
@@ -9805,21 +9870,8 @@
       "source": "ign 1089973 (ATM)"
     },
     {
-      "id": "ign-1089974",
-      "name": "ATM — Leonard County 1",
-      "category": "atm",
-      "region": "leonard",
-      "area": "Leonard County",
-      "wx": -191,
-      "wy": 3086,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089974 (ATM)"
-    },
-    {
       "id": "ign-1089975",
-      "name": "ATM — Watson Bay 4",
+      "name": "ATM — Watson Bay 1",
       "category": "atm",
       "region": "grassrivers",
       "area": "Watson Bay",
@@ -9832,7 +9884,7 @@
     },
     {
       "id": "ign-1089976",
-      "name": "ATM — Watson Bay 1",
+      "name": "ATM — Watson Bay 2",
       "category": "atm",
       "region": "grassrivers",
       "area": "Watson Bay",
@@ -9883,21 +9935,8 @@
       "source": "ign 1089982 (ATM)"
     },
     {
-      "id": "ign-1089983",
-      "name": "ATM — Ambrosia 2",
-      "category": "atm",
-      "region": "ambrosia",
-      "area": "Ambrosia",
-      "wx": -3763,
-      "wy": 2950,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089983 (ATM)"
-    },
-    {
       "id": "ign-1089986",
-      "name": "ATM — Key Lento 3",
+      "name": "ATM — Key Lento 4",
       "category": "atm",
       "region": "leonida_keys",
       "area": "Key Lento",
@@ -9909,8 +9948,21 @@
       "source": "ign 1089986 (ATM)"
     },
     {
+      "id": "ign-1089987",
+      "name": "ATM — Port Gellhorn 5",
+      "category": "atm",
+      "region": "port_gellhorn",
+      "area": "Port Gellhorn",
+      "wx": -5287,
+      "wy": 3588,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089987 (ATM)"
+    },
+    {
       "id": "ign-1089988",
-      "name": "ATM — Capri 3",
+      "name": "ATM — Capri 5",
       "category": "atm",
       "region": "capri",
       "area": "Capri",
@@ -9923,7 +9975,7 @@
     },
     {
       "id": "ign-1089989",
-      "name": "ATM — Port Gellhorn 5",
+      "name": "ATM — Port Gellhorn 1",
       "category": "atm",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
@@ -10066,7 +10118,7 @@
     },
     {
       "id": "ign-1090024",
-      "name": "ATM (Towable) — Tequesta 1",
+      "name": "ATM (Towable) — Tequesta 4",
       "category": "atm",
       "region": "vice_city",
       "area": "Tequesta",
@@ -10092,7 +10144,7 @@
     },
     {
       "id": "ign-1090026",
-      "name": "ATM (Towable) — Downtown 4",
+      "name": "ATM (Towable) — Downtown 3",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10131,7 +10183,7 @@
     },
     {
       "id": "ign-1090030",
-      "name": "ATM (Towable) — Downtown 2",
+      "name": "ATM (Towable) — Downtown 4",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10170,7 +10222,7 @@
     },
     {
       "id": "ign-1090034",
-      "name": "ATM (Towable) — Downtown 7",
+      "name": "ATM (Towable) — Downtown 6",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10183,7 +10235,7 @@
     },
     {
       "id": "ign-1090035",
-      "name": "ATM (Towable) — Downtown 9",
+      "name": "ATM (Towable) — Downtown 11",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10209,7 +10261,7 @@
     },
     {
       "id": "ign-1090037",
-      "name": "ATM (Towable) — Tequesta 4",
+      "name": "ATM (Towable) — Tequesta 1",
       "category": "atm",
       "region": "vice_city",
       "area": "Tequesta",
@@ -10222,7 +10274,7 @@
     },
     {
       "id": "ign-1090038",
-      "name": "ATM (Towable) — Tequesta 5",
+      "name": "ATM (Towable) — Tequesta 6",
       "category": "atm",
       "region": "vice_city",
       "area": "Tequesta",
@@ -10235,7 +10287,7 @@
     },
     {
       "id": "ign-1090040",
-      "name": "ATM (Towable) — Downtown 3",
+      "name": "ATM (Towable) — Downtown 5",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10248,7 +10300,7 @@
     },
     {
       "id": "ign-1090041",
-      "name": "ATM (Towable) — Tequesta 6",
+      "name": "ATM (Towable) — Tequesta 5",
       "category": "atm",
       "region": "vice_city",
       "area": "Tequesta",
@@ -10261,7 +10313,7 @@
     },
     {
       "id": "ign-1090042",
-      "name": "ATM (Towable) — Downtown 12",
+      "name": "ATM (Towable) — Downtown 2",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10274,7 +10326,7 @@
     },
     {
       "id": "ign-1090043",
-      "name": "ATM (Towable) — Downtown 8",
+      "name": "ATM (Towable) — Downtown 7",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10287,7 +10339,7 @@
     },
     {
       "id": "ign-1090045",
-      "name": "ATM (Towable) — Downtown 10",
+      "name": "ATM (Towable) — Downtown 12",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10300,7 +10352,7 @@
     },
     {
       "id": "ign-1090046",
-      "name": "ATM (Towable) — Downtown 5",
+      "name": "ATM (Towable) — Downtown 10",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10339,7 +10391,7 @@
     },
     {
       "id": "ign-1090050",
-      "name": "ATM (Towable) — Peacock Bay 2",
+      "name": "ATM (Towable) — Peacock Bay 3",
       "category": "atm",
       "region": "vice_city",
       "area": "Peacock Bay",
@@ -10352,7 +10404,7 @@
     },
     {
       "id": "ign-1090051",
-      "name": "ATM (Towable) — Downtown 6",
+      "name": "ATM (Towable) — Downtown 8",
       "category": "atm",
       "region": "vice_city",
       "area": "Downtown",
@@ -10378,7 +10430,7 @@
     },
     {
       "id": "ign-1090053",
-      "name": "ATM (Towable) — Vice City 2",
+      "name": "ATM (Towable) — Vice City 3",
       "category": "atm",
       "region": "vice_city",
       "area": "Vice City",
@@ -10404,7 +10456,7 @@
     },
     {
       "id": "ign-1090056",
-      "name": "ATM (Towable) — Salton 1",
+      "name": "ATM (Towable) — Salton 2",
       "category": "atm",
       "region": "vice_city",
       "area": "Salton",
@@ -10417,7 +10469,7 @@
     },
     {
       "id": "ign-1090057",
-      "name": "ATM (Towable) — Vice City 3",
+      "name": "ATM (Towable) — Vice City 2",
       "category": "atm",
       "region": "vice_city",
       "area": "Vice City",
@@ -10456,7 +10508,7 @@
     },
     {
       "id": "ign-1090062",
-      "name": "ATM (Towable) — Bayside 1",
+      "name": "ATM (Towable) — Bayside 2",
       "category": "atm",
       "region": "vice_city",
       "area": "Bayside",
@@ -10482,7 +10534,7 @@
     },
     {
       "id": "ign-1090069",
-      "name": "ATM (Towable) — Ocean Beach 12",
+      "name": "ATM (Towable) — Ocean Beach 4",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10495,7 +10547,7 @@
     },
     {
       "id": "ign-1090070",
-      "name": "ATM (Towable) — Ocean Beach 4",
+      "name": "ATM (Towable) — Ocean Beach 5",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10508,7 +10560,7 @@
     },
     {
       "id": "ign-1090072",
-      "name": "ATM (Towable) — Ocean Beach 6",
+      "name": "ATM (Towable) — Ocean Beach 14",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10521,7 +10573,7 @@
     },
     {
       "id": "ign-1090074",
-      "name": "ATM (Towable) — Ocean Beach 10",
+      "name": "ATM (Towable) — Ocean Beach 9",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10534,7 +10586,7 @@
     },
     {
       "id": "ign-1090075",
-      "name": "ATM (Towable) — Ocean Beach 2",
+      "name": "ATM (Towable) — Ocean Beach 10",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10547,7 +10599,7 @@
     },
     {
       "id": "ign-1090076",
-      "name": "ATM (Towable) — Southside 1",
+      "name": "ATM (Towable) — Southside 2",
       "category": "atm",
       "region": "hamlet",
       "area": "Southside",
@@ -10560,7 +10612,7 @@
     },
     {
       "id": "ign-1090077",
-      "name": "ATM (Towable) — Rockridge 3",
+      "name": "ATM (Towable) — Rockridge 1",
       "category": "atm",
       "region": "vice_city",
       "area": "Rockridge",
@@ -10586,7 +10638,7 @@
     },
     {
       "id": "ign-1090079",
-      "name": "ATM (Towable) — Ocean Beach 16",
+      "name": "ATM (Towable) — Ocean Beach 1",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10599,7 +10651,7 @@
     },
     {
       "id": "ign-1090080",
-      "name": "ATM (Towable) — Ocean Beach 15",
+      "name": "ATM (Towable) — Ocean Beach 6",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10612,7 +10664,7 @@
     },
     {
       "id": "ign-1090082",
-      "name": "ATM (Towable) — Rockridge 1",
+      "name": "ATM (Towable) — Rockridge 2",
       "category": "atm",
       "region": "vice_city",
       "area": "Rockridge",
@@ -10625,7 +10677,7 @@
     },
     {
       "id": "ign-1090083",
-      "name": "ATM (Towable) — Rockridge 2",
+      "name": "ATM (Towable) — Rockridge 3",
       "category": "atm",
       "region": "vice_city",
       "area": "Rockridge",
@@ -10638,7 +10690,7 @@
     },
     {
       "id": "ign-1090084",
-      "name": "ATM (Towable) — Ocean Beach 8",
+      "name": "ATM (Towable) — Ocean Beach 11",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10677,7 +10729,7 @@
     },
     {
       "id": "ign-1090091",
-      "name": "ATM (Towable) — Ocean Beach 11",
+      "name": "ATM (Towable) — Ocean Beach 15",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10703,7 +10755,7 @@
     },
     {
       "id": "ign-1090093",
-      "name": "ATM (Towable) — Ocean Beach 7",
+      "name": "ATM (Towable) — Ocean Beach 8",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10716,7 +10768,7 @@
     },
     {
       "id": "ign-1090094",
-      "name": "ATM (Towable) — Ocean Beach 9",
+      "name": "ATM (Towable) — Ocean Beach 12",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10755,7 +10807,7 @@
     },
     {
       "id": "ign-1090097",
-      "name": "ATM (Towable) — Ocean Beach 13",
+      "name": "ATM (Towable) — Ocean Beach 16",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -10794,7 +10846,7 @@
     },
     {
       "id": "ign-1090101",
-      "name": "ATM (Towable) — Washington Beach 6",
+      "name": "ATM (Towable) — Washington Beach 2",
       "category": "atm",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -10807,7 +10859,7 @@
     },
     {
       "id": "ign-1090102",
-      "name": "ATM (Towable) — Washington Beach 1",
+      "name": "ATM (Towable) — Washington Beach 3",
       "category": "atm",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -10820,7 +10872,7 @@
     },
     {
       "id": "ign-1090104",
-      "name": "ATM (Towable) — Washington Beach 4",
+      "name": "ATM (Towable) — Washington Beach 6",
       "category": "atm",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -10898,7 +10950,7 @@
     },
     {
       "id": "ign-1090111",
-      "name": "ATM (Towable) — Washington Beach 5",
+      "name": "ATM (Towable) — Washington Beach 1",
       "category": "atm",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -10911,7 +10963,7 @@
     },
     {
       "id": "ign-1090113",
-      "name": "ATM (Towable) — Washington Beach 3",
+      "name": "ATM (Towable) — Washington Beach 5",
       "category": "atm",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -10937,7 +10989,7 @@
     },
     {
       "id": "ign-1090117",
-      "name": "ATM (Towable) — Key Lento 2",
+      "name": "ATM (Towable) — Key Lento 1",
       "category": "atm",
       "region": "leonida_keys",
       "area": "Key Lento",
@@ -10988,19 +11040,6 @@
       "source": "ign 1090126 (Bank)"
     },
     {
-      "id": "ign-1090135",
-      "name": "Tequesta Fleeca Big Bank",
-      "category": "bank_vault",
-      "region": "vice_city",
-      "area": "Tequesta",
-      "wx": -951,
-      "wy": -1102,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Banco grande marcado en IGN. Las bóvedas abren tarde y dan 4 estrellas. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090135 (Big Bank)"
-    },
-    {
       "id": "ign-1090154",
       "name": "Dorado Pawn Shop",
       "category": "jewelry",
@@ -11040,32 +11079,6 @@
       "source": "ign 1090172 (High-End Jewelry)"
     },
     {
-      "id": "ign-1090182",
-      "name": "Alpha Convenience Store - Gellhorn",
-      "category": "stickup",
-      "region": "port_gellhorn",
-      "area": "Port Gellhorn",
-      "wx": -5282,
-      "wy": 3583,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090182 (Convenience Store)"
-    },
-    {
-      "id": "ign-1090184",
-      "name": "LTD Food Mart - Capri",
-      "category": "stickup",
-      "region": "capri",
-      "area": "Capri",
-      "wx": -6848,
-      "wy": 544,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090184 (Convenience Store)"
-    },
-    {
       "id": "ign-1090185",
       "name": "Bunch Farms Country Store",
       "category": "stickup",
@@ -11077,6 +11090,19 @@
       "confidence": "medium",
       "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090185 (Convenience Store)"
+    },
+    {
+      "id": "ign-1090189",
+      "name": "Tucker's Citrus Farms",
+      "category": "stickup",
+      "region": "ambrosia",
+      "area": "Ambrosia",
+      "wx": -3758,
+      "wy": 2948,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090189 (Convenience Store)"
     },
     {
       "id": "ign-1090190",
@@ -11118,43 +11144,30 @@
       "source": "ign 1090197 (Convenience Store)"
     },
     {
-      "id": "ign-1090199",
-      "name": "Xero Food Mart - Millport",
+      "id": "ign-1090202",
+      "name": "247 - Belville",
       "category": "stickup",
-      "region": "mount_kalaga",
-      "area": "Millport",
-      "wx": -1282,
-      "wy": 6352,
+      "region": "leonard",
+      "area": "Belville",
+      "wx": -1804,
+      "wy": 2705,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090199 (Convenience Store)"
+      "source": "ign 1090202 (Convenience Store)"
     },
     {
-      "id": "ign-1090201",
-      "name": "RON Stop'N'Snack - Balsero — Balsero 1",
+      "id": "ign-1090208",
+      "name": "Delgado & Sons",
       "category": "stickup",
       "region": "vice_city",
       "area": "Balsero",
-      "wx": -2761,
-      "wy": 921,
+      "wx": -1840,
+      "wy": 379,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090201 (Convenience Store)"
-    },
-    {
-      "id": "ign-1090218",
-      "name": "Emilio's Auto Center Food Store",
-      "category": "stickup",
-      "region": "vice_city",
-      "area": "Rockridge",
-      "wx": -1101,
-      "wy": 732,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090218 (Convenience Store)"
+      "source": "ign 1090208 (Convenience Store)"
     },
     {
       "id": "ign-1090233",
@@ -11456,17 +11469,17 @@
       "source": "ign 1090310 (Safe)"
     },
     {
-      "id": "ign-1090311",
-      "name": "Armory Safe - Vespucci Mansion",
+      "id": "ign-1090312",
+      "name": "Armory Safe 2 - Vespucci Mansion",
       "category": "safe",
       "region": "vice_beach",
       "area": "Bayside",
-      "wx": 473,
-      "wy": 1217,
+      "wx": 466,
+      "wy": 1215,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Caja fuerte marcada en IGN. Está dentro del local, no en la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090311 (Safe)"
+      "source": "ign 1090312 (Safe)"
     },
     {
       "id": "ign-1090313",
@@ -11521,6 +11534,19 @@
       "source": "ign 1090319 (Safe)"
     },
     {
+      "id": "ign-1090320",
+      "name": "Office Safe - Hog Stars Garage",
+      "category": "safe",
+      "region": "ambrosia",
+      "area": "Ambrosia",
+      "wx": -2778,
+      "wy": 4053,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Caja fuerte marcada en IGN. Está dentro del local, no en la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090320 (Safe)"
+    },
+    {
       "id": "ign-1090321",
       "name": "Safe - Biker Hideout",
       "category": "safe",
@@ -11573,6 +11599,19 @@
       "source": "ign 1090325 (Safe)"
     },
     {
+      "id": "ign-1090326",
+      "name": "Lieutenant Room Safe - La Cascara Motel",
+      "category": "safe",
+      "region": "port_gellhorn",
+      "area": "Port Gellhorn",
+      "wx": -6856,
+      "wy": 3979,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Caja fuerte marcada en IGN. Está dentro del local, no en la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090326 (Safe)"
+    },
+    {
       "id": "ign-1090327",
       "name": "Office Safe - Brooks Boatworks",
       "category": "safe",
@@ -11610,6 +11649,19 @@
       "confidence": "medium",
       "tip": "Caja fuerte marcada en IGN. Está dentro del local, no en la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090329 (Safe)"
+    },
+    {
+      "id": "ign-1090331",
+      "name": "Safe - Weed Grow",
+      "category": "safe",
+      "region": "mount_kalaga",
+      "area": "Millport",
+      "wx": -1372,
+      "wy": 7120,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Caja fuerte marcada en IGN. Está dentro del local, no en la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090331 (Safe)"
     },
     {
       "id": "ign-1090332",
@@ -11831,19 +11883,6 @@
       "confidence": "medium",
       "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090350 (Base Jump)"
-    },
-    {
-      "id": "ign-1090351",
-      "name": "High Life Hotel Base Jump",
-      "category": "stunt",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 1974,
-      "wy": -340,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090351 (Base Jump)"
     },
     {
       "id": "ign-1090352",
@@ -12208,6 +12247,19 @@
       "confidence": "medium",
       "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090383 (Knife Flight)"
+    },
+    {
+      "id": "ign-1090384",
+      "name": "Leonida Point Apartments Knife Flight",
+      "category": "stunt",
+      "region": "vice_city",
+      "area": "Downtown",
+      "wx": -481,
+      "wy": -193,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090384 (Knife Flight)"
     },
     {
       "id": "ign-1090385",
@@ -14615,6 +14667,32 @@
       "source": "ign 1090636 (Gas Station)"
     },
     {
+      "id": "ign-1090654",
+      "name": "RON Gas - Balsero — Balsero 1",
+      "category": "gas",
+      "region": "vice_city",
+      "area": "Balsero",
+      "wx": -2751,
+      "wy": 918,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Gasolinera marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090654 (Gas Station)"
+    },
+    {
+      "id": "ign-1090668",
+      "name": "Xero Gas - Belville",
+      "category": "gas",
+      "region": "leonard",
+      "area": "Belville",
+      "wx": -1432,
+      "wy": 2497,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Gasolinera marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090668 (Gas Station)"
+    },
+    {
       "id": "ign-1090669",
       "name": "Arrow Gas - Decor District",
       "category": "gas",
@@ -14628,8 +14706,21 @@
       "source": "ign 1090669 (Gas Station)"
     },
     {
+      "id": "ign-1090677",
+      "name": "Alpha Gas - Gellhorn",
+      "category": "gas",
+      "region": "port_gellhorn",
+      "area": "Port Gellhorn",
+      "wx": -5296,
+      "wy": 3568,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Gasolinera marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090677 (Gas Station)"
+    },
+    {
       "id": "ign-1090697",
-      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 4",
       "category": "charger",
       "region": "leonida_keys",
       "area": "Key Lento",
@@ -14642,7 +14733,7 @@
     },
     {
       "id": "ign-1090698",
-      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 5",
+      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 2",
       "category": "charger",
       "region": "leonida_keys",
       "area": "Key Lento",
@@ -14668,7 +14759,7 @@
     },
     {
       "id": "ign-1090700",
-      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 5",
       "category": "charger",
       "region": "leonida_keys",
       "area": "Key Lento",
@@ -14694,7 +14785,7 @@
     },
     {
       "id": "ign-1090702",
-      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 3",
       "category": "charger",
       "region": "leonida_keys",
       "area": "Key Lento",
@@ -14707,7 +14798,7 @@
     },
     {
       "id": "ign-1090703",
-      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Key Lento 1",
       "category": "charger",
       "region": "leonida_keys",
       "area": "Key Lento",
@@ -14733,7 +14824,7 @@
     },
     {
       "id": "ign-1090705",
-      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 3",
       "category": "charger",
       "region": "hamlet",
       "area": "Hamlet",
@@ -14746,7 +14837,7 @@
     },
     {
       "id": "ign-1090706",
-      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 6",
+      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 7",
       "category": "charger",
       "region": "hamlet",
       "area": "Hamlet",
@@ -14759,7 +14850,7 @@
     },
     {
       "id": "ign-1090707",
-      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 7",
+      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 2",
       "category": "charger",
       "region": "hamlet",
       "area": "Hamlet",
@@ -14798,7 +14889,7 @@
     },
     {
       "id": "ign-1090710",
-      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 6",
       "category": "charger",
       "region": "hamlet",
       "area": "Hamlet",
@@ -14811,7 +14902,7 @@
     },
     {
       "id": "ign-1090711",
-      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Hamlet 4",
       "category": "charger",
       "region": "grassrivers",
       "area": "Hamlet",
@@ -14837,7 +14928,7 @@
     },
     {
       "id": "ign-1090713",
-      "name": "Electric Charger — Electric Vehicle Charger — Watson Bay 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Watson Bay 3",
       "category": "charger",
       "region": "grassrivers",
       "area": "Watson Bay",
@@ -14863,7 +14954,7 @@
     },
     {
       "id": "ign-1090715",
-      "name": "Electric Charger — Electric Vehicle Charger — Watson Bay 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Watson Bay 1",
       "category": "charger",
       "region": "grassrivers",
       "area": "Watson Bay",
@@ -14915,7 +15006,7 @@
     },
     {
       "id": "ign-1090719",
-      "name": "Electric Charger — Electric Vehicle Charger — VCIA 2",
+      "name": "Electric Charger — Electric Vehicle Charger — VCIA 5",
       "category": "charger",
       "region": "vice_city",
       "area": "VCIA",
@@ -14941,7 +15032,7 @@
     },
     {
       "id": "ign-1090721",
-      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 7",
       "category": "charger",
       "region": "vice_city",
       "area": "Tequesta",
@@ -14967,7 +15058,7 @@
     },
     {
       "id": "ign-1090723",
-      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 4",
       "category": "charger",
       "region": "vice_city",
       "area": "Tequesta",
@@ -14980,7 +15071,7 @@
     },
     {
       "id": "ign-1090724",
-      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 1",
       "category": "charger",
       "region": "vice_city",
       "area": "Tequesta",
@@ -15006,7 +15097,7 @@
     },
     {
       "id": "ign-1090726",
-      "name": "Electric Charger — Electric Vehicle Charger — VCIA 4",
+      "name": "Electric Charger — Electric Vehicle Charger — VCIA 2",
       "category": "charger",
       "region": "vice_city",
       "area": "VCIA",
@@ -15019,7 +15110,7 @@
     },
     {
       "id": "ign-1090727",
-      "name": "Electric Charger — Electric Vehicle Charger — VCIA 6",
+      "name": "Electric Charger — Electric Vehicle Charger — VCIA 4",
       "category": "charger",
       "region": "vice_city",
       "area": "VCIA",
@@ -15032,7 +15123,7 @@
     },
     {
       "id": "ign-1090728",
-      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 5",
+      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 2",
       "category": "charger",
       "region": "vice_city",
       "area": "Tequesta",
@@ -15058,7 +15149,7 @@
     },
     {
       "id": "ign-1090731",
-      "name": "Electric Charger — Electric Vehicle Charger — Salton 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Salton 1",
       "category": "charger",
       "region": "vice_city",
       "area": "Salton",
@@ -15071,7 +15162,7 @@
     },
     {
       "id": "ign-1090732",
-      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 3",
       "category": "charger",
       "region": "vice_city",
       "area": "Tequesta",
@@ -15084,7 +15175,7 @@
     },
     {
       "id": "ign-1090733",
-      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 7",
+      "name": "Electric Charger — Electric Vehicle Charger — Tequesta 5",
       "category": "charger",
       "region": "vice_city",
       "area": "Tequesta",
@@ -15097,7 +15188,7 @@
     },
     {
       "id": "ign-1090735",
-      "name": "Electric Charger — Electric Vehicle Charger — Downtown 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Downtown 3",
       "category": "charger",
       "region": "vice_city",
       "area": "Downtown",
@@ -15110,7 +15201,7 @@
     },
     {
       "id": "ign-1090736",
-      "name": "Electric Charger — Electric Vehicle Charger — VCIA 5",
+      "name": "Electric Charger — Electric Vehicle Charger — VCIA 3",
       "category": "charger",
       "region": "vice_city",
       "area": "VCIA",
@@ -15123,7 +15214,7 @@
     },
     {
       "id": "ign-1090737",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 9",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 11",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15136,7 +15227,7 @@
     },
     {
       "id": "ign-1090738",
-      "name": "Electric Charger — Electric Vehicle Charger — Downtown 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Downtown 1",
       "category": "charger",
       "region": "vice_city",
       "area": "Downtown",
@@ -15214,7 +15305,7 @@
     },
     {
       "id": "ign-1090744",
-      "name": "Electric Charger — Electric Vehicle Charger — Bayside 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Bayside 2",
       "category": "charger",
       "region": "vice_city",
       "area": "Bayside",
@@ -15227,7 +15318,7 @@
     },
     {
       "id": "ign-1090745",
-      "name": "Electric Charger — Electric Vehicle Charger — Bayside 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Bayside 4",
       "category": "charger",
       "region": "vice_city",
       "area": "Bayside",
@@ -15240,7 +15331,7 @@
     },
     {
       "id": "ign-1090746",
-      "name": "Electric Charger — Electric Vehicle Charger — Bayside 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Bayside 1",
       "category": "charger",
       "region": "vice_city",
       "area": "Bayside",
@@ -15279,7 +15370,7 @@
     },
     {
       "id": "ign-1090751",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 8",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15292,7 +15383,7 @@
     },
     {
       "id": "ign-1090752",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 12",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 6",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15318,7 +15409,7 @@
     },
     {
       "id": "ign-1090754",
-      "name": "Electric Charger — Electric Vehicle Charger — Bayside 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Bayside 3",
       "category": "charger",
       "region": "vice_city",
       "area": "Bayside",
@@ -15331,7 +15422,7 @@
     },
     {
       "id": "ign-1090755",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 11",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 9",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15357,7 +15448,7 @@
     },
     {
       "id": "ign-1090757",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 8",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 2",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15370,7 +15461,7 @@
     },
     {
       "id": "ign-1090758",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 6",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 4",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15383,7 +15474,7 @@
     },
     {
       "id": "ign-1090759",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 2",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -15409,7 +15500,7 @@
     },
     {
       "id": "ign-1090761",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 3",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15422,7 +15513,7 @@
     },
     {
       "id": "ign-1090762",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 7",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15461,7 +15552,7 @@
     },
     {
       "id": "ign-1090765",
-      "name": "Electric Charger — Electric Vehicle Charger — Stockyard 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Stockyard 4",
       "category": "charger",
       "region": "leonard",
       "area": "Stockyard",
@@ -15474,7 +15565,7 @@
     },
     {
       "id": "ign-1090766",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 7",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 10",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15500,7 +15591,7 @@
     },
     {
       "id": "ign-1090768",
-      "name": "Electric Charger — Electric Vehicle Charger — Stockyard 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Stockyard 3",
       "category": "charger",
       "region": "leonard",
       "area": "Stockyard",
@@ -15513,7 +15604,7 @@
     },
     {
       "id": "ign-1090769",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 5",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 12",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15526,7 +15617,7 @@
     },
     {
       "id": "ign-1090770",
-      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 10",
+      "name": "Electric Charger — Electric Vehicle Charger — Ocean Beach 5",
       "category": "charger",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -15552,7 +15643,7 @@
     },
     {
       "id": "ign-1090772",
-      "name": "Electric Charger — Electric Vehicle Charger — Washington Beach 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Washington Beach 3",
       "category": "charger",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -15617,7 +15708,7 @@
     },
     {
       "id": "ign-1090777",
-      "name": "Electric Charger — Electric Vehicle Charger — Washington Beach 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Washington Beach 1",
       "category": "charger",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -15669,7 +15760,7 @@
     },
     {
       "id": "ign-1090781",
-      "name": "Electric Charger — Electric Vehicle Charger — Port Gellhorn 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Port Gellhorn 2",
       "category": "charger",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
@@ -15695,7 +15786,7 @@
     },
     {
       "id": "ign-1090783",
-      "name": "Electric Charger — Electric Vehicle Charger — Port Gellhorn 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Port Gellhorn 3",
       "category": "charger",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
@@ -15721,7 +15812,7 @@
     },
     {
       "id": "ign-1090785",
-      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 5",
+      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 2",
       "category": "charger",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -16071,19 +16162,6 @@
       "source": "ign 1090845 (Bus Stop)"
     },
     {
-      "id": "ign-1090846",
-      "name": "Bus Stop — Bayside Dr",
-      "category": "transit",
-      "region": "vice_city",
-      "area": "Salton",
-      "wx": -1350,
-      "wy": -836,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090846 (Bus Stop)"
-    },
-    {
       "id": "ign-1090849",
       "name": "Bus Stop — SW 7th St",
       "category": "transit",
@@ -16227,19 +16305,6 @@
       "source": "ign 1090870 (Bus Stop)"
     },
     {
-      "id": "ign-1090872",
-      "name": "Bus Stop — Westbrook Dr - G",
-      "category": "transit",
-      "region": "vice_city",
-      "area": "Little Cuba",
-      "wx": -1453,
-      "wy": -90,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090872 (Bus Stop)"
-    },
-    {
       "id": "ign-1090877",
       "name": "Bus Stop — Catalan Blvd - K",
       "category": "transit",
@@ -16251,6 +16316,32 @@
       "confidence": "medium",
       "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090877 (Bus Stop)"
+    },
+    {
+      "id": "ign-1090878",
+      "name": "Bus Stop — NW 20th St - A",
+      "category": "transit",
+      "region": "vice_city",
+      "area": "Little Cuba",
+      "wx": -1495,
+      "wy": -64,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090878 (Bus Stop)"
+    },
+    {
+      "id": "ign-1090881",
+      "name": "Bus Stop — NW 18th Ave - B",
+      "category": "transit",
+      "region": "vice_city",
+      "area": "Salton",
+      "wx": -1614,
+      "wy": -171,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090881 (Bus Stop)"
     },
     {
       "id": "ign-1090882",
@@ -16448,17 +16539,17 @@
       "source": "ign 1090920 (Bus Stop)"
     },
     {
-      "id": "ign-1090930",
-      "name": "Bus Stop — Rialto Cswy - N",
+      "id": "ign-1090925",
+      "name": "Bus Stop — Rialto Cswy - M",
       "category": "transit",
-      "region": "vice_beach",
+      "region": "vice_city",
       "area": "Bayside",
-      "wx": 243,
-      "wy": 1192,
+      "wx": 219,
+      "wy": 1160,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090930 (Bus Stop)"
+      "source": "ign 1090925 (Bus Stop)"
     },
     {
       "id": "ign-1090931",
@@ -16500,19 +16591,6 @@
       "source": "ign 1090935 (Bus Stop)"
     },
     {
-      "id": "ign-1090936",
-      "name": "Bus Stop — Atlantic Ave - B",
-      "category": "transit",
-      "region": "vice_beach",
-      "area": "Ocean Beach",
-      "wx": 1807,
-      "wy": 233,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090936 (Bus Stop)"
-    },
-    {
       "id": "ign-1090939",
       "name": "Bus Stop — Rialto Cswy - D",
       "category": "transit",
@@ -16524,19 +16602,6 @@
       "confidence": "medium",
       "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090939 (Bus Stop)"
-    },
-    {
-      "id": "ign-1090941",
-      "name": "Bus Stop — SW 9th Ave - A",
-      "category": "transit",
-      "region": "hamlet",
-      "area": "Southside",
-      "wx": -1961,
-      "wy": -1951,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090941 (Bus Stop)"
     },
     {
       "id": "ign-1090944",
@@ -16602,19 +16667,6 @@
       "confidence": "medium",
       "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090953 (Bus Stop)"
-    },
-    {
-      "id": "ign-1090954",
-      "name": "Bus Stop — SW 3rd Ave - A",
-      "category": "transit",
-      "region": "hamlet",
-      "area": "Southside",
-      "wx": -2005,
-      "wy": -2022,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090954 (Bus Stop)"
     },
     {
       "id": "ign-1090956",
@@ -16799,6 +16851,19 @@
       "source": "ign 1090981 (Bus Stop)"
     },
     {
+      "id": "ign-1090985",
+      "name": "Bus Stop — Del Rio Blvd - E",
+      "category": "transit",
+      "region": "vice_city",
+      "area": "Rockridge",
+      "wx": -1398,
+      "wy": 1168,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1090985 (Bus Stop)"
+    },
+    {
       "id": "ign-1090986",
       "name": "Bus Stop — NW 15th Ave - B",
       "category": "transit",
@@ -16810,19 +16875,6 @@
       "confidence": "medium",
       "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090986 (Bus Stop)"
-    },
-    {
-      "id": "ign-1090992",
-      "name": "Bus Stop — Del Rio Blvd - C",
-      "category": "transit",
-      "region": "vice_city",
-      "area": "Rockridge",
-      "wx": -1556,
-      "wy": 1173,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090992 (Bus Stop)"
     },
     {
       "id": "ign-1090994",
@@ -16875,19 +16927,6 @@
       "confidence": "medium",
       "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091003 (Bus Stop)"
-    },
-    {
-      "id": "ign-1091004",
-      "name": "Bus Stop — Catalan Blvd - S",
-      "category": "transit",
-      "region": "vice_city",
-      "area": "Stockyard",
-      "wx": -227,
-      "wy": 1782,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091004 (Bus Stop)"
     },
     {
       "id": "ign-1091012",
@@ -17174,6 +17213,19 @@
       "confidence": "medium",
       "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091077 (Train Station)"
+    },
+    {
+      "id": "ign-1091078",
+      "name": "Train Station — Manatees Stadium",
+      "category": "transit",
+      "region": "vice_city",
+      "area": "Rockridge",
+      "wx": -1541,
+      "wy": 1189,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Parada o estación marcada en IGN. Rompe la línea de visión y pierde la persecución. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1091078 (Train Station)"
     },
     {
       "id": "ign-1091079",
@@ -17801,7 +17853,7 @@
     },
     {
       "id": "ign-1091360",
-      "name": "Cafes & Takeout — Torreri Bread - Downtown — Vice City 2",
+      "name": "Cafes & Takeout — Torreri Bread - Downtown — Vice City 1",
       "category": "food",
       "region": "vice_city",
       "area": "Vice City",
@@ -17814,7 +17866,7 @@
     },
     {
       "id": "ign-1091361",
-      "name": "Cafes & Takeout — Torreri Bread - Downtown — Vice City 1",
+      "name": "Cafes & Takeout — Torreri Bread - Downtown — Vice City 2",
       "category": "food",
       "region": "vice_city",
       "area": "Vice City",
@@ -18463,19 +18515,6 @@
       "source": "ign 1091443 (Bar)"
     },
     {
-      "id": "ign-1091445",
-      "name": "Spicy Mermaid Outdoor Bar",
-      "category": "bar",
-      "region": "vice_city",
-      "area": "Downtown",
-      "wx": -484,
-      "wy": -210,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091445 (Bar)"
-    },
-    {
       "id": "ign-1091446",
       "name": "Hotel Sapphire Poolside Bar",
       "category": "bar",
@@ -18697,17 +18736,17 @@
       "source": "ign 1091509 (Bar)"
     },
     {
-      "id": "ign-1091510",
-      "name": "Acai Dreams Rooftop Bar — Ocean Beach 1",
+      "id": "ign-1091514",
+      "name": "Acai Dreams VIP Bar",
       "category": "bar",
       "region": "vice_beach",
       "area": "Ocean Beach",
-      "wx": 1952,
-      "wy": -332,
+      "wx": 1975,
+      "wy": -327,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091510 (Bar)"
+      "source": "ign 1091514 (Bar)"
     },
     {
       "id": "ign-1091518",
@@ -18828,7 +18867,7 @@
     },
     {
       "id": "ign-1091542",
-      "name": "Street Food — Produce Stall — Port Gellhorn 1",
+      "name": "Street Food — Produce Stall — Port Gellhorn 2",
       "category": "food",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
@@ -18838,6 +18877,19 @@
       "confidence": "medium",
       "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091542 (Street Food)"
+    },
+    {
+      "id": "ign-1091544",
+      "name": "Street Food — Produce Stall — Port Gellhorn 1",
+      "category": "food",
+      "region": "port_gellhorn",
+      "area": "Port Gellhorn",
+      "wx": -5820,
+      "wy": 5281,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1091544 (Street Food)"
     },
     {
       "id": "ign-1091545",
@@ -18892,17 +18944,17 @@
       "source": "ign 1091548 (Street Food)"
     },
     {
-      "id": "ign-1091550",
-      "name": "Street Food — Juice Stall — Stockyard 1",
+      "id": "ign-1091549",
+      "name": "Street Food — Burger Stall",
       "category": "food",
       "region": "leonard",
       "area": "Stockyard",
-      "wx": -328,
-      "wy": 2151,
+      "wx": -323,
+      "wy": 2158,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091550 (Street Food)"
+      "source": "ign 1091549 (Street Food)"
     },
     {
       "id": "ign-1091552",
@@ -18957,17 +19009,17 @@
       "source": "ign 1091556 (Street Food)"
     },
     {
-      "id": "ign-1091557",
-      "name": "Street Food — Boiled Peanuts Stand — Balsero 1",
+      "id": "ign-1091558",
+      "name": "Street Food — Antonio Produce",
       "category": "food",
       "region": "vice_city",
       "area": "Balsero",
-      "wx": -2753,
-      "wy": 787,
+      "wx": -2765,
+      "wy": 772,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091557 (Street Food)"
+      "source": "ign 1091558 (Street Food)"
     },
     {
       "id": "ign-1091560",
@@ -19101,7 +19153,7 @@
     },
     {
       "id": "ign-1091572",
-      "name": "Street Food — Basic Beach - Washington Beach — Washington Beach 1",
+      "name": "Street Food — Basic Beach - Washington Beach — Washington Beach 2",
       "category": "food",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -19127,7 +19179,7 @@
     },
     {
       "id": "ign-1091575",
-      "name": "Street Food — Chihuahua Hotdogs - Downtown — Downtown 2",
+      "name": "Street Food — Chihuahua Hotdogs - Downtown — Downtown 1",
       "category": "food",
       "region": "vice_city",
       "area": "Downtown",
@@ -19283,7 +19335,7 @@
     },
     {
       "id": "ign-1091590",
-      "name": "Street Food — Chihuahua Hotdogs - Downtown — Downtown 1",
+      "name": "Street Food — Chihuahua Hotdogs - Downtown — Downtown 2",
       "category": "food",
       "region": "vice_city",
       "area": "Downtown",
@@ -19322,7 +19374,7 @@
     },
     {
       "id": "ign-1091594",
-      "name": "Street Food — Basic Beach - Washington Beach — Washington Beach 2",
+      "name": "Street Food — Basic Beach - Washington Beach — Washington Beach 1",
       "category": "food",
       "region": "vice_beach",
       "area": "Washington Beach",
@@ -19387,7 +19439,7 @@
     },
     {
       "id": "ign-1091599",
-      "name": "Street Food — Juice Hut - Ocean Beach — Ocean Beach 1",
+      "name": "Street Food — Juice Hut - Ocean Beach — Ocean Beach 2",
       "category": "food",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -19504,7 +19556,7 @@
     },
     {
       "id": "ign-1091610",
-      "name": "Street Food — Juice Hut - Ocean Beach — Ocean Beach 2",
+      "name": "Street Food — Juice Hut - Ocean Beach — Ocean Beach 1",
       "category": "food",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -19659,6 +19711,19 @@
       "source": "ign 1091623 (Street Food)"
     },
     {
+      "id": "ign-1091624",
+      "name": "Street Food — Déjà Brew Coffee — Grassrivers 1",
+      "category": "food",
+      "region": "leonida_keys",
+      "area": "Grassrivers",
+      "wx": -2658,
+      "wy": -4662,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1091624 (Street Food)"
+    },
+    {
       "id": "ign-1091625",
       "name": "Street Food — Kiosk",
       "category": "food",
@@ -19670,19 +19735,6 @@
       "confidence": "medium",
       "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091625 (Street Food)"
-    },
-    {
-      "id": "ign-1091626",
-      "name": "Street Food — Under the Bun",
-      "category": "food",
-      "region": "leonida_keys",
-      "area": "Grassrivers",
-      "wx": -2643,
-      "wy": -4670,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091626 (Street Food)"
     },
     {
       "id": "ign-1091627",
@@ -19774,19 +19826,6 @@
       "confidence": "medium",
       "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091634 (Sculpture)"
-    },
-    {
-      "id": "ign-1091635",
-      "name": "Landmark — Farmer Scrumpy's Apple Orchard",
-      "category": "collectible",
-      "region": "port_gellhorn",
-      "area": "Port Gellhorn",
-      "wx": -5831,
-      "wy": 5271,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091635 (Landmark)"
     },
     {
       "id": "ign-1091636",
@@ -21024,30 +21063,30 @@
       "source": "ign 1091738 (Gellhorn Raceway)"
     },
     {
-      "id": "ign-1091740",
-      "name": "Gellhorn Raceway - Superbikes - Long Loop CCW",
+      "id": "ign-1091741",
+      "name": "Gellhorn Raceway - Superbikes - Full Loop CCW",
       "category": "race",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
-      "wx": -6817,
-      "wy": 2243,
+      "wx": -6814,
+      "wy": 2247,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091740 (Gellhorn Raceway)"
+      "source": "ign 1091741 (Gellhorn Raceway)"
     },
     {
-      "id": "ign-1091744",
-      "name": "Gellhorn Raceway - Supercars - Full Loop",
+      "id": "ign-1091742",
+      "name": "Gellhorn Raceway - Supercars - Basic Loop CCW",
       "category": "race",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
-      "wx": -6841,
-      "wy": 2215,
+      "wx": -6848,
+      "wy": 2207,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091744 (Gellhorn Raceway)"
+      "source": "ign 1091742 (Gellhorn Raceway)"
     },
     {
       "id": "ign-1091745",
@@ -21102,30 +21141,43 @@
       "source": "ign 1091753 (Animal Crackers)"
     },
     {
-      "id": "ign-1091757",
-      "name": "Thrillbilly Mud Club - Dirt Track - Dirt Slam",
+      "id": "ign-1091755",
+      "name": "Thrillbilly Mud Club - Dirt Track - Trash Dash",
       "category": "race",
       "region": "ambrosia",
       "area": "Ambrosia",
-      "wx": -4051,
-      "wy": 4692,
+      "wx": -4060,
+      "wy": 4690,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091757 (Thrillbilly Mud Club)"
+      "source": "ign 1091755 (Thrillbilly Mud Club)"
     },
     {
-      "id": "ign-1091761",
-      "name": "Thrillbilly Mud Club - Oval - Skid Loop",
+      "id": "ign-1091760",
+      "name": "Thrillbilly Mud Club - Dirt Track - Big Mud",
       "category": "race",
       "region": "ambrosia",
       "area": "Ambrosia",
-      "wx": -3931,
-      "wy": 4997,
+      "wx": -4040,
+      "wy": 4703,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091761 (Thrillbilly Mud Club)"
+      "source": "ign 1091760 (Thrillbilly Mud Club)"
+    },
+    {
+      "id": "ign-1091762",
+      "name": "Thrillbilly Mud Club - Oval - Figure 8 Blitz",
+      "category": "race",
+      "region": "ambrosia",
+      "area": "Ambrosia",
+      "wx": -3927,
+      "wy": 4995,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1091762 (Thrillbilly Mud Club)"
     },
     {
       "id": "ign-1091763",
@@ -21154,17 +21206,17 @@
       "source": "ign 1091765 (Hit 'n' Run VC)"
     },
     {
-      "id": "ign-1091769",
-      "name": "Hit 'N' Run VC - Salton - Airport Run",
+      "id": "ign-1091768",
+      "name": "Hit 'N' Run VC - Salton - Freeway Run",
       "category": "race",
       "region": "vice_city",
       "area": "Salton",
-      "wx": -1327,
-      "wy": -420,
+      "wx": -1331,
+      "wy": -423,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091769 (Hit 'n' Run VC)"
+      "source": "ign 1091768 (Hit 'n' Run VC)"
     },
     {
       "id": "ign-1091771",
@@ -21180,43 +21232,43 @@
       "source": "ign 1091771 (Hit 'n' Run VC)"
     },
     {
-      "id": "ign-1091773",
-      "name": "Top Fun Drones - Allied Crystal",
+      "id": "ign-1091772",
+      "name": "Top Fun Drones - Captain O'Malley Marina",
       "category": "race",
       "region": "ambrosia",
       "area": "Ambrosia",
-      "wx": -2680,
-      "wy": 3251,
+      "wx": -2685,
+      "wy": 3249,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091773 (Top Fun Drones)"
+      "source": "ign 1091772 (Top Fun Drones)"
     },
     {
-      "id": "ign-1091775",
-      "name": "Top Fun Drones - Navitrak",
+      "id": "ign-1091776",
+      "name": "Top Fun Drones - Apollo Aggregates",
       "category": "race",
       "region": "vice_city",
       "area": "Balsero",
-      "wx": -2868,
-      "wy": 783,
+      "wx": -2864,
+      "wy": 784,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091775 (Top Fun Drones)"
+      "source": "ign 1091776 (Top Fun Drones)"
     },
     {
-      "id": "ign-1091779",
-      "name": "Top Fun Drones - Swampy Sal's Safari Park",
+      "id": "ign-1091780",
+      "name": "Top Fun Drones - Camp Moonflower",
       "category": "race",
       "region": "capri",
       "area": "Balsero",
-      "wx": -4221,
+      "wx": -4215,
       "wy": 923,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091779 (Top Fun Drones)"
+      "source": "ign 1091780 (Top Fun Drones)"
     },
     {
       "id": "ign-1091782",
@@ -21232,17 +21284,17 @@
       "source": "ign 1091782 (Top Fun Drones)"
     },
     {
-      "id": "ign-1091786",
-      "name": "Top Fun Drones - Ivory Tower",
+      "id": "ign-1091784",
+      "name": "Top Fun Drones - Avarice Petroleum",
       "category": "race",
       "region": "vice_beach",
       "area": "Ocean Beach",
-      "wx": 1768,
-      "wy": -887,
+      "wx": 1759,
+      "wy": -890,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091786 (Top Fun Drones)"
+      "source": "ign 1091784 (Top Fun Drones)"
     },
     {
       "id": "ign-1091788",
@@ -21310,17 +21362,17 @@
       "source": "ign 1091801 (Top Fun Drones)"
     },
     {
-      "id": "ign-1091804",
-      "name": "Top Fun Drones - Port Gellhorn",
+      "id": "ign-1091802",
+      "name": "Top Fun Drones - Manifest Canyon",
       "category": "race",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
-      "wx": -5607,
-      "wy": 5046,
+      "wx": -5613,
+      "wy": 5045,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091804 (Top Fun Drones)"
+      "source": "ign 1091802 (Top Fun Drones)"
     },
     {
       "id": "ign-1091805",
@@ -21336,17 +21388,17 @@
       "source": "ign 1091805 (Top Fun Drones)"
     },
     {
-      "id": "ign-1091808",
-      "name": "Top Fun Drones - Hot Skidz",
+      "id": "ign-1091809",
+      "name": "Top Fun Drones - Thundergolf",
       "category": "race",
       "region": "leonard",
       "area": "Waning Sands",
-      "wx": -302,
-      "wy": 3653,
+      "wx": -297,
+      "wy": 3654,
       "precision": "exact",
       "confidence": "medium",
       "tip": "Carrera o desafío marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091808 (Top Fun Drones)"
+      "source": "ign 1091809 (Top Fun Drones)"
     },
     {
       "id": "ign-1091813",
@@ -21581,6 +21633,19 @@
       "confidence": "medium",
       "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091837 (Magazine)"
+    },
+    {
+      "id": "ign-1091838",
+      "name": "Magazine — Manly Gaze",
+      "category": "collectible",
+      "region": "port_gellhorn",
+      "area": "Port Gellhorn",
+      "wx": -5828,
+      "wy": 5259,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1091838 (Magazine)"
     },
     {
       "id": "ign-1091839",
@@ -22101,19 +22166,6 @@
       "confidence": "medium",
       "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091894 (Jack of Hearts)"
-    },
-    {
-      "id": "ign-1091895",
-      "name": "Jack of Hearts — Zaria RI RI Luckett - Bronze",
-      "category": "collectible",
-      "region": "vice_city",
-      "area": "Balsero",
-      "wx": -2020,
-      "wy": 806,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091895 (Jack of Hearts)"
     },
     {
       "id": "ign-1091896",
@@ -22766,45 +22818,6 @@
       "source": "ign 1091954 (Kingfishers)"
     },
     {
-      "id": "ign-1091957",
-      "name": "La Cascara Motel",
-      "category": "illegal_op",
-      "region": "port_gellhorn",
-      "area": "Port Gellhorn",
-      "wx": -6858,
-      "wy": 3960,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Sitio de banda marcado en IGN. Trata el botín como droga o mercancía. Banda: Kolt & Associates. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091957 (Kolt & Associates)"
-    },
-    {
-      "id": "ign-1091961",
-      "name": "Weed Grow",
-      "category": "illegal_op",
-      "region": "mount_kalaga",
-      "area": "Millport",
-      "wx": -1369,
-      "wy": 7114,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Sitio de banda marcado en IGN. Trata el botín como droga o mercancía. Banda: M7. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091961 (M7)"
-    },
-    {
-      "id": "ign-1091964",
-      "name": "Hog Stars Garage",
-      "category": "illegal_op",
-      "region": "ambrosia",
-      "area": "Ambrosia",
-      "wx": -2774,
-      "wy": 4063,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Sitio de banda marcado en IGN. Trata el botín como droga o mercancía. Banda: Final Chapter. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091964 (Final Chapter)"
-    },
-    {
       "id": "ign-1091968",
       "name": "La Perle Trap House",
       "category": "illegal_op",
@@ -22883,21 +22896,8 @@
       "source": "ign 1096601 (ATM (Towable))"
     },
     {
-      "id": "ign-1096602",
-      "name": "ATM (Towable) — Belville 2",
-      "category": "atm",
-      "region": "leonard",
-      "area": "Belville",
-      "wx": -1805,
-      "wy": 2715,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1096602 (ATM (Towable))"
-    },
-    {
       "id": "ign-1096603",
-      "name": "ATM (Towable) — Waning Sands 2",
+      "name": "ATM (Towable) — Waning Sands 4",
       "category": "atm",
       "region": "leonard",
       "area": "Waning Sands",
@@ -22936,7 +22936,7 @@
     },
     {
       "id": "ign-1096607",
-      "name": "ATM (Towable) — Waning Sands 3",
+      "name": "ATM (Towable) — Waning Sands 5",
       "category": "atm",
       "region": "leonard",
       "area": "Waning Sands",
@@ -22962,7 +22962,7 @@
     },
     {
       "id": "ign-1096609",
-      "name": "ATM (Towable) — Waning Sands 4",
+      "name": "ATM (Towable) — Waning Sands 3",
       "category": "atm",
       "region": "leonard",
       "area": "Waning Sands",
@@ -23001,7 +23001,7 @@
     },
     {
       "id": "ign-1096614",
-      "name": "ATM (Towable) — Ambrosia 3",
+      "name": "ATM (Towable) — Ambrosia 1",
       "category": "atm",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -23014,7 +23014,7 @@
     },
     {
       "id": "ign-1096615",
-      "name": "ATM (Towable) — Capri 3",
+      "name": "ATM (Towable) — Capri 4",
       "category": "atm",
       "region": "capri",
       "area": "Capri",
@@ -23027,7 +23027,7 @@
     },
     {
       "id": "ign-1096618",
-      "name": "ATM (Towable) — Capri 2",
+      "name": "ATM (Towable) — Capri 3",
       "category": "atm",
       "region": "capri",
       "area": "Capri",
@@ -23053,7 +23053,7 @@
     },
     {
       "id": "ign-1096620",
-      "name": "ATM (Towable) — Capri 4",
+      "name": "ATM (Towable) — Capri 2",
       "category": "atm",
       "region": "capri",
       "area": "Capri",
@@ -23066,7 +23066,7 @@
     },
     {
       "id": "ign-1096621",
-      "name": "ATM (Towable) — Belville 1",
+      "name": "ATM (Towable) — Belville 3",
       "category": "atm",
       "region": "leonard",
       "area": "Belville",
@@ -23131,7 +23131,7 @@
     },
     {
       "id": "ign-1096629",
-      "name": "ATM — Capri 2",
+      "name": "ATM — Capri 1",
       "category": "atm",
       "region": "capri",
       "area": "Capri",
@@ -23144,7 +23144,7 @@
     },
     {
       "id": "ign-1096631",
-      "name": "ATM — Waning Sands 3",
+      "name": "ATM — Waning Sands 1",
       "category": "atm",
       "region": "leonard",
       "area": "Waning Sands",
@@ -23157,7 +23157,7 @@
     },
     {
       "id": "ign-1096633",
-      "name": "ATM — Ocean Beach 17",
+      "name": "ATM — Ocean Beach 22",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -23170,7 +23170,7 @@
     },
     {
       "id": "ign-1096634",
-      "name": "ATM — Ocean Beach 13",
+      "name": "ATM — Ocean Beach 23",
       "category": "atm",
       "region": "vice_beach",
       "area": "Ocean Beach",
@@ -23183,7 +23183,7 @@
     },
     {
       "id": "ign-1096635",
-      "name": "ATM — Belville 1",
+      "name": "ATM — Belville 2",
       "category": "atm",
       "region": "leonard",
       "area": "Belville",
@@ -23195,21 +23195,8 @@
       "source": "ign 1096635 (ATM)"
     },
     {
-      "id": "ign-1096636",
-      "name": "ATM — Millport 1",
-      "category": "atm",
-      "region": "mount_kalaga",
-      "area": "Millport",
-      "wx": -1116,
-      "wy": 6490,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1096636 (ATM)"
-    },
-    {
       "id": "ign-1096639",
-      "name": "ATM — Waning Sands 6",
+      "name": "ATM — Waning Sands 3",
       "category": "atm",
       "region": "leonard",
       "area": "Waning Sands",
@@ -23221,8 +23208,21 @@
       "source": "ign 1096639 (ATM)"
     },
     {
+      "id": "ign-1096640",
+      "name": "ATM — Millport 3",
+      "category": "atm",
+      "region": "mount_kalaga",
+      "area": "Millport",
+      "wx": -1281,
+      "wy": 6351,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1096640 (ATM)"
+    },
+    {
       "id": "ign-1096641",
-      "name": "ATM — Port Gellhorn 8",
+      "name": "ATM — Port Gellhorn 4",
       "category": "atm",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
@@ -23248,7 +23248,7 @@
     },
     {
       "id": "ign-1096643",
-      "name": "ATM — Ambrosia 1",
+      "name": "ATM — Ambrosia 3",
       "category": "atm",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -23258,6 +23258,19 @@
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1096643 (ATM)"
+    },
+    {
+      "id": "ign-1096645",
+      "name": "ATM — Millport 1",
+      "category": "atm",
+      "region": "mount_kalaga",
+      "area": "Millport",
+      "wx": -1130,
+      "wy": 6483,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1096645 (ATM)"
     },
     {
       "id": "ign-1096649",
@@ -23271,6 +23284,19 @@
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1096649 (ATM)"
+    },
+    {
+      "id": "ign-1096650",
+      "name": "ATM — Capri 2",
+      "category": "atm",
+      "region": "capri",
+      "area": "Capri",
+      "wx": -6843,
+      "wy": 536,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1096650 (ATM)"
     },
     {
       "id": "ign-1096651",
@@ -23300,7 +23326,7 @@
     },
     {
       "id": "ign-1096653",
-      "name": "ATM — Capri 6",
+      "name": "ATM — Capri 4",
       "category": "atm",
       "region": "capri",
       "area": "Capri",
@@ -23313,7 +23339,7 @@
     },
     {
       "id": "ign-1096654",
-      "name": "ATM — Waning Sands 4",
+      "name": "ATM — Waning Sands 6",
       "category": "atm",
       "region": "leonard",
       "area": "Waning Sands",
@@ -23520,19 +23546,6 @@
       "source": "ign 1096680 (Purchasable Garage)"
     },
     {
-      "id": "ign-1096692",
-      "name": "La Costa Poolside Bar",
-      "category": "bar",
-      "region": "capri",
-      "area": "Capri",
-      "wx": -7095,
-      "wy": 113,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1096692 (Bar)"
-    },
-    {
       "id": "ign-1096693",
       "name": "The Pier Hotel Poolside Bar",
       "category": "bar",
@@ -23664,7 +23677,7 @@
     },
     {
       "id": "ign-1096705",
-      "name": "Street Food — Boiled Peanuts Stand — Lummox County 2",
+      "name": "Street Food — Boiled Peanuts Stand — Lummox County 1",
       "category": "food",
       "region": "mount_kalaga",
       "area": "Lummox County",
@@ -23677,7 +23690,7 @@
     },
     {
       "id": "ign-1096706",
-      "name": "Street Food — Boiled Peanuts Stand — Lummox County 1",
+      "name": "Street Food — Boiled Peanuts Stand — Lummox County 2",
       "category": "food",
       "region": "mount_kalaga",
       "area": "Lummox County",
@@ -23807,7 +23820,7 @@
     },
     {
       "id": "ign-1096720",
-      "name": "Electric Charger — Electric Vehicle Charger — Lummox County 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Lummox County 3",
       "category": "charger",
       "region": "mount_kalaga",
       "area": "Lummox County",
@@ -23820,7 +23833,7 @@
     },
     {
       "id": "ign-1096721",
-      "name": "Electric Charger — Electric Vehicle Charger — Lummox County 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Lummox County 2",
       "category": "charger",
       "region": "mount_kalaga",
       "area": "Lummox County",
@@ -23846,7 +23859,7 @@
     },
     {
       "id": "ign-1096723",
-      "name": "Electric Charger — Electric Vehicle Charger — Belville 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Belville 4",
       "category": "charger",
       "region": "leonard",
       "area": "Belville",
@@ -23885,7 +23898,7 @@
     },
     {
       "id": "ign-1096728",
-      "name": "Electric Charger — Electric Vehicle Charger — Waning Sands 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Waning Sands 4",
       "category": "charger",
       "region": "leonard",
       "area": "Waning Sands",
@@ -23898,7 +23911,7 @@
     },
     {
       "id": "ign-1096729",
-      "name": "Electric Charger — Electric Vehicle Charger — Waning Sands 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Waning Sands 2",
       "category": "charger",
       "region": "leonard",
       "area": "Waning Sands",
@@ -23911,7 +23924,7 @@
     },
     {
       "id": "ign-1096730",
-      "name": "Electric Charger — Electric Vehicle Charger — Millport 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Millport 1",
       "category": "charger",
       "region": "leonard",
       "area": "Millport",
@@ -23924,7 +23937,7 @@
     },
     {
       "id": "ign-1096731",
-      "name": "Electric Charger — Electric Vehicle Charger — Millport 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Millport 4",
       "category": "charger",
       "region": "mount_kalaga",
       "area": "Millport",
@@ -23937,7 +23950,7 @@
     },
     {
       "id": "ign-1096732",
-      "name": "Electric Charger — Electric Vehicle Charger — Millport 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Millport 2",
       "category": "charger",
       "region": "leonard",
       "area": "Millport",
@@ -23950,7 +23963,7 @@
     },
     {
       "id": "ign-1096733",
-      "name": "Electric Charger — Electric Vehicle Charger — Millport 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Millport 3",
       "category": "charger",
       "region": "mount_kalaga",
       "area": "Millport",
@@ -23963,7 +23976,7 @@
     },
     {
       "id": "ign-1096734",
-      "name": "Electric Charger — Electric Vehicle Charger — Lummox County 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Lummox County 1",
       "category": "charger",
       "region": "mount_kalaga",
       "area": "Lummox County",
@@ -23976,7 +23989,7 @@
     },
     {
       "id": "ign-1096735",
-      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 7",
+      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 1",
       "category": "charger",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -23989,7 +24002,7 @@
     },
     {
       "id": "ign-1096736",
-      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 1",
+      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 5",
       "category": "charger",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -24015,7 +24028,7 @@
     },
     {
       "id": "ign-1096738",
-      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 3",
       "category": "charger",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -24041,7 +24054,7 @@
     },
     {
       "id": "ign-1096740",
-      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 7",
       "category": "charger",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -24054,7 +24067,7 @@
     },
     {
       "id": "ign-1096741",
-      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 6",
+      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 4",
       "category": "charger",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -24067,7 +24080,7 @@
     },
     {
       "id": "ign-1096742",
-      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Ambrosia 6",
       "category": "charger",
       "region": "ambrosia",
       "area": "Ambrosia",
@@ -24080,7 +24093,7 @@
     },
     {
       "id": "ign-1096743",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 8",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 6",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -24093,7 +24106,7 @@
     },
     {
       "id": "ign-1096744",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 11",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 1",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -24106,7 +24119,7 @@
     },
     {
       "id": "ign-1096745",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 2",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 3",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -24119,7 +24132,7 @@
     },
     {
       "id": "ign-1096746",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 4",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 10",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -24132,7 +24145,7 @@
     },
     {
       "id": "ign-1096747",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 6",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 5",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -24158,7 +24171,7 @@
     },
     {
       "id": "ign-1096749",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 4",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -24171,7 +24184,7 @@
     },
     {
       "id": "ign-1096750",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 5",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 8",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -24197,7 +24210,7 @@
     },
     {
       "id": "ign-1096752",
-      "name": "Electric Charger — Electric Vehicle Charger — Capri 10",
+      "name": "Electric Charger — Electric Vehicle Charger — Capri 11",
       "category": "charger",
       "region": "capri",
       "area": "Capri",
@@ -24236,7 +24249,7 @@
     },
     {
       "id": "ign-1096756",
-      "name": "Electric Charger — Electric Vehicle Charger — Watson Bay 3",
+      "name": "Electric Charger — Electric Vehicle Charger — Watson Bay 2",
       "category": "charger",
       "region": "grassrivers",
       "area": "Watson Bay",
@@ -24431,7 +24444,7 @@
     },
     {
       "id": "ign-1115613",
-      "name": "Magazine — Help Me Help You Help Me: The Pyramid of Success — Port Gellhorn 1",
+      "name": "Magazine — Help Me Help You Help Me: The Pyramid of Success — Port Gellhorn 2",
       "category": "collectible",
       "region": "port_gellhorn",
       "area": "Port Gellhorn",
