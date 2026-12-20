@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-20T18:57:20.335Z",
+  "updatedAt": "2026-12-20T22:55:46.022Z",
   "locations": [
     {
       "id": "gtadb-L1029",
@@ -4317,84 +4317,6 @@
       "confidence": "low",
       "tip": "Posible front o compound por el nombre en gtadb. Trata el botín como droga o mercancía. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L709 (descubierto automáticamente)"
-    },
-    {
-      "id": "gtadb-L7110",
-      "name": "Posible objetivo (Balsero)",
-      "category": "gas",
-      "region": "vice_city",
-      "area": "Balsero",
-      "wx": -2746,
-      "wy": 917,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Gasolinera nueva en gtadb.",
-      "source": "gtadb L7110 (descubierto automáticamente)"
-    },
-    {
-      "id": "gtadb-L7125",
-      "name": "Posible tienda robable (Emerald Springs)",
-      "category": "stickup",
-      "region": "ambrosia",
-      "area": "Emerald Springs",
-      "wx": -4172,
-      "wy": 2774,
-      "precision": "exact",
-      "confidence": "low",
-      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
-      "source": "gtadb L7125 (descubierto automáticamente)"
-    },
-    {
-      "id": "gtadb-L7127",
-      "name": "Lindsay Jean's - Handmade Crafts",
-      "category": "stickup",
-      "region": "ambrosia",
-      "area": "Emerald Springs",
-      "wx": -4121,
-      "wy": 2811,
-      "precision": "exact",
-      "confidence": "low",
-      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
-      "source": "gtadb L7127 (descubierto automáticamente)"
-    },
-    {
-      "id": "gtadb-L7134",
-      "name": "Paradise Spring - Restaurant",
-      "category": "stickup",
-      "region": "ambrosia",
-      "area": "Emerald Springs",
-      "wx": -4061,
-      "wy": 2760,
-      "precision": "exact",
-      "confidence": "low",
-      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
-      "source": "gtadb L7134 (descubierto automáticamente)"
-    },
-    {
-      "id": "gtadb-L7190",
-      "name": "Posible tienda robable (Sahara Arena)",
-      "category": "stickup",
-      "region": "vice_city",
-      "area": "Sahara Arena",
-      "wx": -211,
-      "wy": 426,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
-      "source": "gtadb L7190 (descubierto automáticamente)"
-    },
-    {
-      "id": "gtadb-L7206",
-      "name": "Pay 'N' Spray",
-      "category": "paynspray",
-      "region": "grassrivers",
-      "area": "Southwind",
-      "wx": -6431,
-      "wy": -6277,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Pay ’n’ Spray detectado en gtadb. Pierde estrellas y vende el coche con tracker.",
-      "source": "gtadb L7206 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L733",
