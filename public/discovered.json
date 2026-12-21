@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-21T12:25:15.046Z",
+  "updatedAt": "2026-12-21T22:17:00.184Z",
   "locations": [
     {
       "id": "gtadb-L1029",
@@ -27,6 +27,19 @@
       "confidence": "low",
       "tip": "Posible front o compound por el nombre en gtadb. Trata el botín como droga o mercancía. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L1047 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L1056",
+      "name": "Anti Sugar Residence",
+      "category": "illegal_op",
+      "region": "ambrosia",
+      "area": "Allied Crystal",
+      "wx": -3189,
+      "wy": 3742,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Posible front o compound por el nombre en gtadb. Trata el botín como droga o mercancía. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L1056 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L1059",
@@ -2096,6 +2109,19 @@
       "source": "gtadb L3281 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L3286",
+      "name": "24/7",
+      "category": "stickup",
+      "region": "leonard",
+      "area": "Atlantic Island",
+      "wx": 936,
+      "wy": 2919,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L3286 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L3308",
       "name": "Dirt Merchant",
       "category": "modshop",
@@ -2148,6 +2174,32 @@
       "source": "gtadb L3325 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L3353",
+      "name": "Pay 'N' Spray",
+      "category": "paynspray",
+      "region": "vice_city",
+      "area": "Balsero",
+      "wx": -1835,
+      "wy": 354,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Pay ’n’ Spray detectado en gtadb. Pierde estrellas y vende el coche con tracker.",
+      "source": "gtadb L3353 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L3368",
+      "name": "Pay 'N' Spray",
+      "category": "paynspray",
+      "region": "leonard",
+      "area": "Waning Sands",
+      "wx": 323,
+      "wy": 3758,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Pay ’n’ Spray detectado en gtadb. Pierde estrellas y vende el coche con tracker.",
+      "source": "gtadb L3368 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L3416",
       "name": "The Atoll Bar & Grill",
       "category": "stickup",
@@ -2172,6 +2224,19 @@
       "confidence": "low",
       "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L3417 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L3453",
+      "name": "24/7",
+      "category": "stickup",
+      "region": "mount_kalaga",
+      "area": "Lummox County",
+      "wx": -4047,
+      "wy": 7170,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L3453 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L349",
@@ -2276,6 +2341,19 @@
       "confidence": "medium",
       "tip": "Comisaría detectada en gtadb. No planifiques la huida hacia aquí.",
       "source": "gtadb L3685 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L3730",
+      "name": "LTD Food Mart",
+      "category": "stickup",
+      "region": "capri",
+      "area": "Capri",
+      "wx": -6843,
+      "wy": 540,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L3730 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L3760",
@@ -2679,6 +2757,19 @@
       "confidence": "medium",
       "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
       "source": "gtadb L4633 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L4680",
+      "name": "Xero Gas Station",
+      "category": "gas",
+      "region": "vice_city",
+      "area": "Tequesta",
+      "wx": -1080,
+      "wy": -897,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Gasolinera nueva en gtadb.",
+      "source": "gtadb L4680 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L4719",
@@ -3474,6 +3565,19 @@
       "source": "gtadb L6210 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L6218",
+      "name": "Xero Food Mart",
+      "category": "stickup",
+      "region": "mount_kalaga",
+      "area": "Millport",
+      "wx": -1264,
+      "wy": 6330,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6218 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L6222",
       "name": "Pay 'N' Spray",
       "category": "paynspray",
@@ -3968,6 +4072,19 @@
       "source": "gtadb L652 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L6520",
+      "name": "Pay 'N' Spray",
+      "category": "paynspray",
+      "region": "capri",
+      "area": "Vice-Dale County",
+      "wx": -4203,
+      "wy": -251,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Pay ’n’ Spray detectado en gtadb. Pierde estrellas y vende el coche con tracker.",
+      "source": "gtadb L6520 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L653",
       "name": "Bridge",
       "category": "transit",
@@ -4044,6 +4161,19 @@
       "confidence": "medium",
       "tip": "Gasolinera nueva en gtadb.",
       "source": "gtadb L6561 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L6579",
+      "name": "Xero Food Mart",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Omega Pkwy",
+      "wx": -3636,
+      "wy": 729,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L6579 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L6708",
@@ -4397,6 +4527,45 @@
       "source": "gtadb L7206 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L7207",
+      "name": "Pay 'N' Spray",
+      "category": "paynspray",
+      "region": "hamlet",
+      "area": "Salton",
+      "wx": -1576,
+      "wy": -1628,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Pay ’n’ Spray detectado en gtadb. Pierde estrellas y vende el coche con tracker.",
+      "source": "gtadb L7207 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7210",
+      "name": "Pay 'N' Spray",
+      "category": "paynspray",
+      "region": "vice_beach",
+      "area": "Washington Beach",
+      "wx": 1483,
+      "wy": 2145,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Pay ’n’ Spray detectado en gtadb. Pierde estrellas y vende el coche con tracker.",
+      "source": "gtadb L7210 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7250",
+      "name": "Posible objetivo (Rockridge)",
+      "category": "gas",
+      "region": "vice_city",
+      "area": "Rockridge",
+      "wx": -1090,
+      "wy": 721,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Gasolinera nueva en gtadb.",
+      "source": "gtadb L7250 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L733",
       "name": "Goliath",
       "category": "illegal_op",
@@ -4551,6 +4720,19 @@
       "confidence": "low",
       "tip": "Comisaría detectada en gtadb. No planifiques la huida hacia aquí. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L829 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L839",
+      "name": "Wildland Zoo Beach Bar",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Vice-Dale County",
+      "wx": 116,
+      "wy": 575,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L839 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L842",
@@ -7101,6 +7283,19 @@
       "source": "ign 1089669 (Arcade)"
     },
     {
+      "id": "ign-1089672",
+      "name": "Arcade — Street Trash 3: Dezombifier — Rockridge 1",
+      "category": "activity",
+      "region": "vice_city",
+      "area": "Rockridge",
+      "wx": -1109,
+      "wy": 734,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Actividad marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089672 (Arcade)"
+    },
+    {
       "id": "ign-1089673",
       "name": "Arcade — Street Trash 3: Dezombifier — Washington Beach 1",
       "category": "activity",
@@ -9506,19 +9701,6 @@
       "source": "ign 1089904 (ATM)"
     },
     {
-      "id": "ign-1089906",
-      "name": "ATM — Balsero 3",
-      "category": "atm",
-      "region": "vice_city",
-      "area": "Balsero",
-      "wx": -1837,
-      "wy": 369,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1089906 (ATM)"
-    },
-    {
       "id": "ign-1089909",
       "name": "ATM — Balsero 1",
       "category": "atm",
@@ -11170,19 +11352,6 @@
       "source": "ign 1090172 (High-End Jewelry)"
     },
     {
-      "id": "ign-1090184",
-      "name": "LTD Food Mart - Capri",
-      "category": "stickup",
-      "region": "capri",
-      "area": "Capri",
-      "wx": -6848,
-      "wy": 544,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090184 (Convenience Store)"
-    },
-    {
       "id": "ign-1090185",
       "name": "Bunch Farms Country Store",
       "category": "stickup",
@@ -11207,19 +11376,6 @@
       "confidence": "medium",
       "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090189 (Convenience Store)"
-    },
-    {
-      "id": "ign-1090196",
-      "name": "Xero Food Mart - Buckskin Swamp — Balsero 1",
-      "category": "stickup",
-      "region": "vice_city",
-      "area": "Balsero",
-      "wx": -3630,
-      "wy": 738,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090196 (Convenience Store)"
     },
     {
       "id": "ign-1090197",
@@ -11248,19 +11404,6 @@
       "source": "ign 1090209 (Convenience Store)"
     },
     {
-      "id": "ign-1090218",
-      "name": "Emilio's Auto Center Food Store",
-      "category": "stickup",
-      "region": "vice_city",
-      "area": "Rockridge",
-      "wx": -1101,
-      "wy": 732,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090218 (Convenience Store)"
-    },
-    {
       "id": "ign-1090223",
       "name": "XYZ Market",
       "category": "stickup",
@@ -11272,19 +11415,6 @@
       "confidence": "medium",
       "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090223 (Convenience Store)"
-    },
-    {
-      "id": "ign-1090233",
-      "name": "247 - Washington Beach",
-      "category": "stickup",
-      "region": "leonard",
-      "area": "Washington Beach",
-      "wx": 928,
-      "wy": 2908,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090233 (Convenience Store)"
     },
     {
       "id": "ign-1090242",
@@ -14576,32 +14706,6 @@
       "source": "ign 1090600 (Under the Bridge)"
     },
     {
-      "id": "ign-1090605",
-      "name": "Pay 'N' Spray - Salton",
-      "category": "paynspray",
-      "region": "hamlet",
-      "area": "Peacock Bay",
-      "wx": -1581,
-      "wy": -1632,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Pay ’n’ Spray marcado en IGN. Pierde estrellas y vende el coche con tracker. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090605 (Pay 'N' Spray)"
-    },
-    {
-      "id": "ign-1090609",
-      "name": "Pay 'N' Spray - West Vice-Dale County",
-      "category": "paynspray",
-      "region": "capri",
-      "area": "VCIA",
-      "wx": -4207,
-      "wy": -262,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Pay ’n’ Spray marcado en IGN. Pierde estrellas y vende el coche con tracker. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090609 (Pay 'N' Spray)"
-    },
-    {
       "id": "ign-1090636",
       "name": "Globe Oil Gas - Hamlet",
       "category": "gas",
@@ -14613,19 +14717,6 @@
       "confidence": "medium",
       "tip": "Gasolinera marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090636 (Gas Station)"
-    },
-    {
-      "id": "ign-1090644",
-      "name": "Xero Gas - Tequesta",
-      "category": "gas",
-      "region": "vice_city",
-      "area": "Tequesta",
-      "wx": -1088,
-      "wy": -897,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Gasolinera marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090644 (Gas Station)"
     },
     {
       "id": "ign-1090667",
@@ -14652,19 +14743,6 @@
       "confidence": "medium",
       "tip": "Gasolinera marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090669 (Gas Station)"
-    },
-    {
-      "id": "ign-1090686",
-      "name": "Xero Gas - Millport",
-      "category": "gas",
-      "region": "mount_kalaga",
-      "area": "Millport",
-      "wx": -1303,
-      "wy": 6361,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Gasolinera marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090686 (Gas Station)"
     },
     {
       "id": "ign-1090697",
@@ -18346,19 +18424,6 @@
       "source": "ign 1091439 (Bar)"
     },
     {
-      "id": "ign-1091441",
-      "name": "Wildland Zoo Beach Bar",
-      "category": "bar",
-      "region": "vice_city",
-      "area": "Bayside",
-      "wx": 103,
-      "wy": 576,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Bar marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091441 (Bar)"
-    },
-    {
       "id": "ign-1091443",
       "name": "Hotel Sapphire Lounge Bar",
       "category": "bar",
@@ -19748,19 +19813,6 @@
       "confidence": "medium",
       "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091639 (Landmark)"
-    },
-    {
-      "id": "ign-1091640",
-      "name": "Curiosity — Anti Sugar Residence",
-      "category": "collectible",
-      "region": "ambrosia",
-      "area": "Ambrosia",
-      "wx": -3197,
-      "wy": 3748,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091640 (Curiosity)"
     },
     {
       "id": "ign-1091641",
@@ -23013,19 +23065,6 @@
       "source": "ign 1096609 (ATM (Towable))"
     },
     {
-      "id": "ign-1096610",
-      "name": "ATM (Towable) — Millport 2",
-      "category": "atm",
-      "region": "mount_kalaga",
-      "area": "Millport",
-      "wx": -1282,
-      "wy": 6330,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1096610 (ATM (Towable))"
-    },
-    {
       "id": "ign-1096612",
       "name": "ATM (Towable) — Ambrosia 3",
       "category": "atm",
@@ -23323,19 +23362,6 @@
       "confidence": "medium",
       "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1096642 (ATM)"
-    },
-    {
-      "id": "ign-1096649",
-      "name": "ATM — Lummox County 3",
-      "category": "atm",
-      "region": "mount_kalaga",
-      "area": "Lummox County",
-      "wx": -4051,
-      "wy": 7175,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1096649 (ATM)"
     },
     {
       "id": "ign-1096651",
