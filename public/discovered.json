@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-21T02:50:25.581Z",
+  "updatedAt": "2026-12-21T12:25:15.046Z",
   "locations": [
     {
       "id": "gtadb-L1029",
@@ -4317,6 +4317,84 @@
       "confidence": "low",
       "tip": "Posible front o compound por el nombre en gtadb. Trata el botín como droga o mercancía. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L709 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7110",
+      "name": "Posible objetivo (Balsero)",
+      "category": "gas",
+      "region": "vice_city",
+      "area": "Balsero",
+      "wx": -2746,
+      "wy": 917,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Gasolinera nueva en gtadb.",
+      "source": "gtadb L7110 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7125",
+      "name": "Posible tienda robable (Emerald Springs)",
+      "category": "stickup",
+      "region": "ambrosia",
+      "area": "Emerald Springs",
+      "wx": -4172,
+      "wy": 2774,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L7125 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7127",
+      "name": "Lindsay Jean's - Handmade Crafts",
+      "category": "stickup",
+      "region": "ambrosia",
+      "area": "Emerald Springs",
+      "wx": -4121,
+      "wy": 2811,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L7127 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7134",
+      "name": "Paradise Spring - Restaurant",
+      "category": "stickup",
+      "region": "ambrosia",
+      "area": "Emerald Springs",
+      "wx": -4061,
+      "wy": 2760,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L7134 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7190",
+      "name": "Posible tienda robable (Sahara Arena)",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Sahara Arena",
+      "wx": -211,
+      "wy": 426,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L7190 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7206",
+      "name": "Pay 'N' Spray",
+      "category": "paynspray",
+      "region": "grassrivers",
+      "area": "Southwind",
+      "wx": -6431,
+      "wy": -6277,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Pay ’n’ Spray detectado en gtadb. Pierde estrellas y vende el coche con tracker.",
+      "source": "gtadb L7206 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L733",
@@ -9805,6 +9883,19 @@
       "source": "ign 1089956 (ATM)"
     },
     {
+      "id": "ign-1089957",
+      "name": "ATM — Balsero 7",
+      "category": "atm",
+      "region": "vice_city",
+      "area": "Balsero",
+      "wx": -2764,
+      "wy": 927,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1089957 (ATM)"
+    },
+    {
       "id": "ign-1089958",
       "name": "ATM — Hamlet 1",
       "category": "atm",
@@ -11142,19 +11233,6 @@
       "confidence": "medium",
       "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090197 (Convenience Store)"
-    },
-    {
-      "id": "ign-1090201",
-      "name": "RON Stop'N'Snack - Balsero — Balsero 1",
-      "category": "stickup",
-      "region": "vice_city",
-      "area": "Balsero",
-      "wx": -2761,
-      "wy": 921,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090201 (Convenience Store)"
     },
     {
       "id": "ign-1090209",
@@ -17436,19 +17514,6 @@
       "source": "ign 1091187 (Moses Vehicle)"
     },
     {
-      "id": "ign-1091222",
-      "name": "Sportswear — Eris",
-      "category": "clothing",
-      "region": "vice_city",
-      "area": "Vice City",
-      "wx": -193,
-      "wy": 410,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda de ropa o estilo marcada en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091222 (Sportswear)"
-    },
-    {
       "id": "ign-1091258",
       "name": "Souvenir & Swimwear — Key Lento Kahuna",
       "category": "clothing",
@@ -17499,19 +17564,6 @@
       "confidence": "medium",
       "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1091329 (Cafes & Takeout)"
-    },
-    {
-      "id": "ign-1091330",
-      "name": "Cafes & Takeout — Black Bear Cafe",
-      "category": "food",
-      "region": "ambrosia",
-      "area": "Ambrosia",
-      "wx": -4109,
-      "wy": 2806,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091330 (Cafes & Takeout)"
     },
     {
       "id": "ign-1091331",
