@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-22T12:13:56.351Z",
+  "updatedAt": "2026-12-22T20:36:33.518Z",
   "locations": [
     {
       "id": "gtadb-L1029",
@@ -417,6 +417,19 @@
       "confidence": "low",
       "tip": "Estación nueva en gtadb. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L1408 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L1432",
+      "name": "Parking Lot",
+      "category": "transit",
+      "region": "port_gellhorn",
+      "area": "Port Gellhorn",
+      "wx": -6387,
+      "wy": 2936,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Estación nueva en gtadb. gtadb lo marca como no confirmado. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L1432 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L1434",
@@ -4590,6 +4603,19 @@
       "confidence": "low",
       "tip": "Posible front o compound por el nombre en gtadb. Trata el botín como droga o mercancía. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L733 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7339",
+      "name": "C.H.O Appliances",
+      "category": "stickup",
+      "region": "ambrosia",
+      "area": "US-35",
+      "wx": -2632,
+      "wy": 4088,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L7339 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L735",
