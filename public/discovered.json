@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-22T20:36:33.518Z",
+  "updatedAt": "2026-12-24T03:50:26.181Z",
   "locations": [
     {
       "id": "gtadb-L1029",
@@ -183,6 +183,19 @@
       "confidence": "medium",
       "tip": "Joyería o pawn detectado en gtadb. Caja fuerte trasera; vende a Yasmani.",
       "source": "gtadb L1161 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L1172",
+      "name": "Psychic Boutique & Garden",
+      "category": "stickup",
+      "region": "leonida_keys",
+      "area": "Sunbelt Hwy",
+      "wx": -2958,
+      "wy": -6523,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L1172 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L1190",
@@ -417,6 +430,19 @@
       "confidence": "low",
       "tip": "Estación nueva en gtadb. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L1408 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L1409",
+      "name": "Gavin's Creek East Bridge",
+      "category": "transit",
+      "region": "grassrivers",
+      "area": "Watson Bay",
+      "wx": -4540,
+      "wy": -3186,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Estación nueva en gtadb. gtadb lo marca como no confirmado. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L1409 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L1432",
@@ -1756,6 +1782,19 @@
       "confidence": "low",
       "tip": "Estación nueva en gtadb. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L2732 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L2733",
+      "name": "Leith River Central Bridge",
+      "category": "transit",
+      "region": "leonard",
+      "area": "Waning Sands",
+      "wx": 216,
+      "wy": 4234,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Estación nueva en gtadb. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L2733 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L275",
@@ -3253,6 +3292,32 @@
       "source": "gtadb L555 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L5565",
+      "name": "24/7 Gas Station",
+      "category": "stickup",
+      "region": "leonard",
+      "area": "Belville",
+      "wx": -1825,
+      "wy": 2705,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L5565 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L5573",
+      "name": "Xero Food Mart",
+      "category": "stickup",
+      "region": "leonard",
+      "area": "Belville",
+      "wx": -1422,
+      "wy": 2522,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L5573 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L5593",
       "name": "Posible objetivo (La Perle)",
       "category": "gas",
@@ -4629,6 +4694,19 @@
       "confidence": "medium",
       "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
       "source": "gtadb L735 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7449",
+      "name": "Henry J Edwards Airport",
+      "category": "airport",
+      "region": "grassrivers",
+      "area": "Watson Bay",
+      "wx": -5806,
+      "wy": -2498,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Pista nueva en gtadb.",
+      "source": "gtadb L7449 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L75",
@@ -12873,19 +12951,6 @@
       "source": "ign 1090434 (Under the Bridge)"
     },
     {
-      "id": "ign-1090435",
-      "name": "Under the Bridge — Leith River Central",
-      "category": "stunt",
-      "region": "leonard",
-      "area": "Waning Sands",
-      "wx": 209,
-      "wy": 4242,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090435 (Under the Bridge)"
-    },
-    {
       "id": "ign-1090437",
       "name": "Under the Bridge — Waning Sands Overpass",
       "category": "stunt",
@@ -14600,19 +14665,6 @@
       "confidence": "medium",
       "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090585 (Under the Bridge)"
-    },
-    {
-      "id": "ign-1090586",
-      "name": "Under the Bridge — Gavin's Creek East",
-      "category": "stunt",
-      "region": "grassrivers",
-      "area": "Watson Bay",
-      "wx": -4540,
-      "wy": -3173,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Stunt marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090586 (Under the Bridge)"
     },
     {
       "id": "ign-1090587",
@@ -23338,19 +23390,6 @@
       "source": "ign 1096634 (ATM)"
     },
     {
-      "id": "ign-1096635",
-      "name": "ATM — Belville 1",
-      "category": "atm",
-      "region": "leonard",
-      "area": "Belville",
-      "wx": -1422,
-      "wy": 2522,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1096635 (ATM)"
-    },
-    {
       "id": "ign-1096636",
       "name": "ATM — Millport 1",
       "category": "atm",
@@ -24519,19 +24558,6 @@
       "confidence": "medium",
       "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1115609 (Magazine)"
-    },
-    {
-      "id": "ign-1115611",
-      "name": "Magazine — Dicked Down in Deep Space — Key Lento 1",
-      "category": "collectible",
-      "region": "leonida_keys",
-      "area": "Key Lento",
-      "wx": -2950,
-      "wy": -6528,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1115611 (Magazine)"
     },
     {
       "id": "ign-1115612",
