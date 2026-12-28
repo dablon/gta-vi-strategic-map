@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-27T19:15:26.657Z",
+  "updatedAt": "2026-12-28T03:34:57.178Z",
   "locations": [
     {
       "id": "gtadb-L1029",
@@ -898,6 +898,19 @@
       "confidence": "medium",
       "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
       "source": "gtadb L1887 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L1895",
+      "name": "Capri Regional Medical Center",
+      "category": "hospital",
+      "region": "capri",
+      "area": "Capri",
+      "wx": -6877,
+      "wy": -123,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Hospital nuevo en gtadb.",
+      "source": "gtadb L1895 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L19",
@@ -1860,6 +1873,19 @@
       "confidence": "low",
       "tip": "Posible front o compound por el nombre en gtadb. Trata el botín como droga o mercancía. Inferido del tipo de edificio en gtadb; sin verificación.",
       "source": "gtadb L2788 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L2861",
+      "name": "Tech Point",
+      "category": "stickup",
+      "region": "vice_city",
+      "area": "Tequesta",
+      "wx": -686,
+      "wy": -838,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
+      "source": "gtadb L2861 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L2863",
