@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "updatedAt": "2026-12-28T03:34:57.178Z",
+  "updatedAt": "2026-12-30T12:22:54.447Z",
   "locations": [
     {
       "id": "gtadb-L1029",
@@ -2538,6 +2538,19 @@
       "source": "gtadb L3912 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L3920",
+      "name": "Moorings",
+      "category": "stickup",
+      "region": "grassrivers",
+      "area": "Southwind",
+      "wx": -6250,
+      "wy": -6482,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. gtadb lo marca como no confirmado. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L3920 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L393",
       "name": "Bite House",
       "category": "stickup",
@@ -2824,6 +2837,19 @@
       "source": "gtadb L4490 (descubierto automáticamente)"
     },
     {
+      "id": "gtadb-L4587",
+      "name": "Watson Marina - Boat Repairs",
+      "category": "marina",
+      "region": "grassrivers",
+      "area": "Watson Bay",
+      "wx": -5211,
+      "wy": -2925,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Marina detectada en gtadb. La policía terrestre no sigue al agua.",
+      "source": "gtadb L4587 (descubierto automáticamente)"
+    },
+    {
       "id": "gtadb-L4633",
       "name": "Taco Bomb",
       "category": "stickup",
@@ -2835,6 +2861,19 @@
       "confidence": "medium",
       "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
       "source": "gtadb L4633 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L4661",
+      "name": "Ivring Brothers - Bait & Tackle",
+      "category": "stickup",
+      "region": "grassrivers",
+      "area": "Watson Bay",
+      "wx": -5039,
+      "wy": -2997,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L4661 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L4680",
@@ -4629,6 +4668,19 @@
       "confidence": "medium",
       "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás.",
       "source": "gtadb L7190 (descubierto automáticamente)"
+    },
+    {
+      "id": "gtadb-L7197",
+      "name": "Claim to Frame",
+      "category": "stickup",
+      "region": "grassrivers",
+      "area": "Sweetbay Rd",
+      "wx": -4870,
+      "wy": -3431,
+      "precision": "exact",
+      "confidence": "low",
+      "tip": "Tienda detectada en gtadb. Caja rápida, entra por atrás. Inferido del tipo de edificio en gtadb; sin verificación.",
+      "source": "gtadb L7197 (descubierto automáticamente)"
     },
     {
       "id": "gtadb-L7206",
@@ -11506,19 +11558,6 @@
       "confidence": "medium",
       "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1090209 (Convenience Store)"
-    },
-    {
-      "id": "ign-1090216",
-      "name": "Poppers Convenience Store",
-      "category": "stickup",
-      "region": "grassrivers",
-      "area": "Watson Bay",
-      "wx": -4929,
-      "wy": -3424,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Tienda marcada en IGN. Caja rápida, entra por atrás. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1090216 (Convenience Store)"
     },
     {
       "id": "ign-1090223",
@@ -18502,19 +18541,6 @@
       "source": "ign 1091411 (Cafes & Takeout)"
     },
     {
-      "id": "ign-1091412",
-      "name": "Cafes & Takeout — Carla's Pantry",
-      "category": "food",
-      "region": "grassrivers",
-      "area": "Watson Bay",
-      "wx": -4873,
-      "wy": -3427,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Café o puesto de comida marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1091412 (Cafes & Takeout)"
-    },
-    {
       "id": "ign-1091413",
       "name": "Cafes & Takeout — Grassrivers Cafe & Deli",
       "category": "food",
@@ -23442,6 +23468,19 @@
       "source": "ign 1096641 (ATM)"
     },
     {
+      "id": "ign-1096642",
+      "name": "ATM — Watson Bay 4",
+      "category": "atm",
+      "region": "grassrivers",
+      "area": "Watson Bay",
+      "wx": -4929,
+      "wy": -3425,
+      "precision": "exact",
+      "confidence": "medium",
+      "tip": "Cajero marcado en IGN. El remolcable se engancha y se abre lejos de la calle. Posición proyectada desde el mapa de IGN Leonida.",
+      "source": "ign 1096642 (ATM)"
+    },
+    {
       "id": "ign-1096651",
       "name": "ATM — Belville 3",
       "category": "atm",
@@ -24441,19 +24480,6 @@
       "confidence": "medium",
       "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
       "source": "ign 1102847 (Magazine)"
-    },
-    {
-      "id": "ign-1102849",
-      "name": "Magazine — Remote Strike: A Modern Military Memoir — Southwind 1",
-      "category": "collectible",
-      "region": "grassrivers",
-      "area": "Southwind",
-      "wx": -6246,
-      "wy": -6493,
-      "precision": "exact",
-      "confidence": "medium",
-      "tip": "Coleccionable marcado en IGN. Posición proyectada desde el mapa de IGN Leonida.",
-      "source": "ign 1102849 (Magazine)"
     },
     {
       "id": "ign-1102851",
